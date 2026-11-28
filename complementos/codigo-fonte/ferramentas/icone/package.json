@@ -1,0 +1,10 @@
+{
+  "name": "radar-concursos-icone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplica o ícone e a versão no RadarConcursos.exe (opcional)",
+  "dependencies": {
+    "pe-library": "^1.0.1",
+    "resedit": "^2.0.3"
+  }
+}

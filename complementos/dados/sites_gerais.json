@@ -1,0 +1,84 @@
+{
+ "sites_gerais": [
+  {
+   "nome": "Qconcursos",
+   "url": "https://www.qconcursos.com/questoes-de-concursos/concursos?by_situation[]=4"
+  },
+  {
+   "nome": "Centraldeconcursos",
+   "url": "https://centraldeconcursos.com.br/concursos"
+  },
+  {
+   "nome": "Aprovaconcursos",
+   "url": "https://www.aprovaconcursos.com.br/noticias/categoria/noticias/"
+  },
+  {
+   "nome": "Acheconcursos",
+   "url": "https://www.acheconcursos.com.br/concursos-sao-paulo"
+  },
+  {
+   "nome": "Jcconcursos",
+   "url": "https://jcconcursos.com.br/concursos/inscricoes-abertas/sp"
+  },
+  {
+   "nome": "Ibamsp",
+   "url": "https://www.ibamsp-concursos.org.br/index/abertos/"
+  },
+  {
+   "nome": "Concursosnobrasil",
+   "url": "https://concursosnobrasil.com/concursos/sp/"
+  },
+  {
+   "nome": "Concursopublico",
+   "url": "http://www.concursopublico.sp.gov.br/PortalConcurso/noauth/PortalDeConcursos.do?acao=concursoInscrAberta"
+  },
+  {
+   "nome": "Atlaspublico",
+   "url": "https://atlaspublico.com.br/concursos/sp"
+  },
+  {
+   "nome": "Estratégia (site com outros links, entrar no site e analisar cada um dos links dentro dele)",
+   "url": "https://concursos.estrategia.com/portal/concursos-abertos/"
+  },
+  {
+   "nome": "Policiamilitar",
+   "url": "https://concursos.policiamilitar.sp.gov.br/"
+  },
+  {
+   "nome": "folha.qconcursos",
+   "url": "https://folha.qconcursos.com/n/concursos-sao-paulo"
+  },
+  {
+   "nome": "concursosnobrasil",
+   "url": "https://concursosnobrasil.com/concursos/sp/sao-paulo-cidade/"
+  },
+  {
+   "nome": "editorasolucao",
+   "url": "https://www.editorasolucao.com.br/blog/concursos-abertos-sp"
+  },
+  {
+   "nome": "acheconcursos",
+   "url": "https://www.acheconcursos.com.br/concursos-abertos"
+  },
+  {
+   "nome": "grancursosonline",
+   "url": "https://blog.grancursosonline.com.br/concursos-sao-paulo-sp/"
+  },
+  {
+   "nome": "avancasp",
+   "url": "https://avancasp.selecao.net.br/index/abertos/"
+  },
+  {
+   "nome": "institutomais",
+   "url": "https://www.institutomais.org.br/Concursos/ConcursosAbertos"
+  },
+  {
+   "nome": "ibgpconcursos",
+   "url": "https://novo.ibgpconcursos.com.br/inscricoes_abertas.jsp"
+  },
+  {
+   "nome": "rboconcursos",
+   "url": "https://rboconcursos.selecao.net.br/"
+  }
+ ]
+}

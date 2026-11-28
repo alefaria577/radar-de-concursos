@@ -1,0 +1,1743 @@
+{
+ "_explicacao": "Descrições gerais dos cargos, usadas quando o edital ainda não foi lido ou não traz as atribuições. Cada termo é comparado com o nome do cargo (sem acento, minúsculas); vale o termo mais longo encontrado. Pode editar e acrescentar.",
+ "cargos": [
+  {
+   "termos": [
+    "auxiliar de vida escolar",
+    "agente de inclusao escolar"
+   ],
+   "nome": "Auxiliar de Desenvolvimento Infantil / Vida Escolar",
+   "resumo": "Cuida de crianças em creches e escolas (higiene, alimentação, recreação) e acompanha alunos com deficiência nas atividades diárias.",
+   "requisito": "Ensino médio (às vezes magistério)"
+  },
+  {
+   "termos": [
+    "agente de defesa do consumidor",
+    "fiscal de defesa do consumidor"
+   ],
+   "nome": "Agente de Defesa do Consumidor (Procon)",
+   "resumo": "Fiscaliza estabelecimentos, apura reclamações de consumidores e aplica o Código de Defesa do Consumidor.",
+   "requisito": "Ensino superior (conforme o edital)"
+  },
+  {
+   "termos": [
+    "especialista em saude"
+   ],
+   "nome": "Especialista em Saúde",
+   "resumo": "Profissional de saúde de nível superior na rede pública (enfermeiro, farmacêutico, fisioterapeuta, psicólogo, nutricionista etc., conforme a especialidade).",
+   "requisito": "Ensino superior na área + registro no conselho"
+  },
+  {
+   "termos": [
+    "enfermeiro fiscal",
+    "fiscal enfermeiro",
+    "farmaceutico fiscal",
+    "medico fiscal",
+    "fiscal biologo"
+   ],
+   "nome": "Fiscal de Conselho Profissional",
+   "resumo": "Fiscaliza o exercício da profissão em hospitais, clínicas, farmácias e empresas, verificando registro e condições de trabalho.",
+   "requisito": "Ensino superior na profissão + registro no conselho"
+  },
+  {
+   "termos": [
+    "operador metroviario",
+    "agente metroviario",
+    "analista metroferroviario",
+    "tecnico metroferroviario"
+   ],
+   "nome": "Agente/Operador Metroviário",
+   "resumo": "Opera trens e estações e atende os passageiros do metrô/trem urbano; os técnicos cuidam da manutenção e os analistas da gestão.",
+   "requisito": "Ensino médio ou técnico (analista: superior)"
+  },
+  {
+   "termos": [
+    "tecnico de controle interno",
+    "agente de controle interno"
+   ],
+   "nome": "Técnico de Controle Interno",
+   "resumo": "Apoio às auditorias internas: conferência de documentos, contratos, despesas e prestação de contas.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "tecnico de manutencao",
+    "tecnico em manutencao"
+   ],
+   "nome": "Técnico de Manutenção",
+   "resumo": "Faz manutenção preventiva e corretiva de equipamentos e instalações (elétrica, mecânica, eletrônica), conforme a especialidade.",
+   "requisito": "Curso técnico na área"
+  },
+  {
+   "termos": [
+    "tecnico em estradas",
+    "tecnico de estradas"
+   ],
+   "nome": "Técnico em Estradas",
+   "resumo": "Acompanha obras e manutenção de rodovias: topografia, controle de materiais, fiscalização de serviços e conservação.",
+   "requisito": "Curso técnico em Estradas/Edificações"
+  },
+  {
+   "termos": [
+    "analista censitario"
+   ],
+   "nome": "Analista Censitário",
+   "resumo": "Planeja e analisa pesquisas e dados estatísticos, sistemas e logística das operações censitárias.",
+   "requisito": "Ensino superior na área"
+  },
+  {
+   "termos": [
+    "agente de pesquisas e mapeamento",
+    "agente de pesquisa",
+    "agente censitario"
+   ],
+   "nome": "Agente de Pesquisas e Mapeamento (IBGE)",
+   "resumo": "Coleta e revisa dados de pesquisas, atualiza mapas e cadastros de endereços e supervisiona recenseadores.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "recenseador"
+   ],
+   "nome": "Recenseador",
+   "resumo": "Visita domicílios para entrevistar moradores e registrar as respostas das pesquisas e do censo (geralmente vaga temporária).",
+   "requisito": "Ensino fundamental completo"
+  },
+  {
+   "termos": [
+    "tecnico de operacao",
+    "tecnico de operacoes"
+   ],
+   "nome": "Técnico de Operação",
+   "resumo": "Opera e monitora equipamentos e processos industriais (refinarias, usinas, terminais), seguindo normas de segurança.",
+   "requisito": "Curso técnico na área"
+  },
+  {
+   "termos": [
+    "analista educacional",
+    "analista de educacao"
+   ],
+   "nome": "Analista Educacional",
+   "resumo": "Atividades técnicas de nível superior nas secretarias de educação: gestão escolar, planejamento pedagógico, inspeção ou áreas administrativas.",
+   "requisito": "Ensino superior (Pedagogia ou área do cargo)"
+  },
+  {
+   "termos": [
+    "leiturista",
+    "agente de leitura"
+   ],
+   "nome": "Leiturista",
+   "resumo": "Faz a leitura dos hidrômetros (relógios de água) nas casas e empresas, entrega contas e informa irregularidades.",
+   "requisito": "Ensino fundamental ou médio"
+  },
+  {
+   "termos": [
+    "analista do seguro social"
+   ],
+   "nome": "Analista do Seguro Social (INSS)",
+   "resumo": "Atividades de nível superior no INSS: análise de benefícios, serviço social, reabilitação profissional e gestão.",
+   "requisito": "Ensino superior na área do cargo"
+  },
+  {
+   "termos": [
+    "tecnico do banco central"
+   ],
+   "nome": "Técnico do Banco Central",
+   "resumo": "Apoio administrativo e técnico nas áreas do Banco Central (gestão, segurança, suporte).",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "tecnico fazendario",
+    "tecnico tributario",
+    "tecnico da receita",
+    "agente fazendario"
+   ],
+   "nome": "Técnico Fazendário / Tributário",
+   "resumo": "Apoio à fiscalização tributária: atendimento ao contribuinte, cadastro, cobrança, conferência de documentos fiscais e rotinas administrativas.",
+   "requisito": "Ensino médio (em alguns estados, superior)"
+  },
+  {
+   "termos": [
+    "analista de transito",
+    "analista do detran"
+   ],
+   "nome": "Analista de Trânsito",
+   "resumo": "Atividades de nível superior no Detran: gestão de processos de habilitação e veículos, educação para o trânsito, análise de recursos e áreas de apoio.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "assistente tecnico de transito",
+    "assistente de transito",
+    "agente de servicos de transito"
+   ],
+   "nome": "Assistente de Trânsito (Detran)",
+   "resumo": "Atendimento ao público no Detran: emissão de documentos de veículos e habilitação, protocolo e rotinas administrativas.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "vistoriador"
+   ],
+   "nome": "Vistoriador",
+   "resumo": "Faz a vistoria de veículos: confere chassi, motor, equipamentos obrigatórios e documentação para licenciamento e transferência.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "fotografo tecnico-pericial",
+    "fotografo tecnico pericial",
+    "fotografo pericial"
+   ],
+   "nome": "Fotógrafo Técnico-Pericial",
+   "resumo": "Fotografa locais de crime, vestígios e corpos para documentar as perícias e laudos.",
+   "requisito": "Ensino médio (ou superior, conforme o estado)"
+  },
+  {
+   "termos": [
+    "medico legista",
+    "perito legista",
+    "perito medico legista"
+   ],
+   "nome": "Médico Legista",
+   "resumo": "Faz exames de corpo de delito, necropsias e laudos médico-legais para investigações policiais e processos.",
+   "requisito": "Medicina + registro no CRM"
+  },
+  {
+   "termos": [
+    "analista de procuradoria"
+   ],
+   "nome": "Analista de Procuradoria",
+   "resumo": "Apoio técnico aos procuradores: pesquisa jurídica, cálculos, análise de processos administrativos e judiciais, conforme a área.",
+   "requisito": "Ensino superior (Direito ou área do cargo)"
+  },
+  {
+   "termos": [
+    "assistente de procuradoria",
+    "tecnico de procuradoria"
+   ],
+   "nome": "Assistente de Procuradoria",
+   "resumo": "Apoio administrativo à procuradoria: protocolo, controle de prazos de processos, organização de documentos e atendimento.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "analista da defensoria",
+    "analista de defensoria",
+    "analista em gestao especializada de defensoria"
+   ],
+   "nome": "Analista da Defensoria",
+   "resumo": "Apoio técnico de nível superior aos defensores públicos: análise jurídica, serviço social, psicologia, contabilidade ou TI, conforme a especialidade.",
+   "requisito": "Ensino superior na área do cargo"
+  },
+  {
+   "termos": [
+    "assistente da defensoria",
+    "tecnico da defensoria",
+    "assistente de defensoria",
+    "tecnico de defensoria"
+   ],
+   "nome": "Técnico/Assistente da Defensoria",
+   "resumo": "Atendimento às pessoas que procuram a Defensoria Pública, triagem de casos, organização de processos e apoio administrativo aos defensores.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "analista ministerial",
+    "analista do mp"
+   ],
+   "nome": "Analista do Ministério Público",
+   "resumo": "Atividades de nível superior nas promotorias: análise jurídica de processos, pareceres técnicos e gestão administrativa, conforme a área (direito, contabilidade, TI, serviço social...).",
+   "requisito": "Ensino superior na área do cargo"
+  },
+  {
+   "termos": [
+    "tecnico ministerial",
+    "tecnico do ministerio publico",
+    "agente de promotoria"
+   ],
+   "nome": "Técnico do Ministério Público",
+   "resumo": "Apoio administrativo às promotorias: atendimento ao público, andamento de procedimentos, protocolo, arquivo e rotinas de secretaria.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "tecnico de controle externo",
+    "agente de fiscalizacao financeira"
+   ],
+   "nome": "Técnico de Controle Externo",
+   "resumo": "Apoio às auditorias do Tribunal de Contas: organização de processos, levantamento de dados, conferência de documentos e rotinas administrativas.",
+   "requisito": "Ensino médio (alguns tribunais exigem superior)"
+  },
+  {
+   "termos": [
+    "consultor legislativo"
+   ],
+   "nome": "Consultor Legislativo",
+   "resumo": "Elabora estudos, pareceres e minutas de projetos de lei para os parlamentares, na área de especialidade (direito, economia, saúde, educação etc.).",
+   "requisito": "Ensino superior na área da consultoria"
+  },
+  {
+   "termos": [
+    "tecnico de laboratorio"
+   ],
+   "nome": "Técnico de Laboratório",
+   "resumo": "Prepara aulas práticas e experimentos, cuida de equipamentos, reagentes e amostras e apoia pesquisas no laboratório, na área da especialidade do cargo.",
+   "requisito": "Curso técnico na área"
+  },
+  {
+   "termos": [
+    "tecnico em assuntos educacionais"
+   ],
+   "nome": "Técnico em Assuntos Educacionais",
+   "resumo": "Planeja e acompanha programas educacionais, currículos e atividades pedagógicas em instituições de ensino.",
+   "requisito": "Pedagogia ou licenciatura"
+  },
+  {
+   "termos": [
+    "analista de assuntos administrativos",
+    "administrador de empresas"
+   ],
+   "nome": "Analista de Assuntos Administrativos",
+   "resumo": "Gestão administrativa em universidades e órgãos: planejamento, contratos, orçamento, pessoal e processos.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "assistente em administracao",
+    "tecnico em assuntos administrativos",
+    "auxiliar em administracao"
+   ],
+   "nome": "Assistente em Administração (instituição federal/universidade)",
+   "resumo": "Rotinas administrativas em universidades e institutos: atendimento, documentos, compras, pessoal, protocolo e apoio às secretarias.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "locutor",
+    "operador de audio",
+    "sonoplasta"
+   ],
+   "nome": "Locutor / Operador de Áudio",
+   "resumo": "Faz locução e opera equipamentos de som e estúdio (rádio, TV, eventos).",
+   "requisito": "Ensino médio + registro profissional (DRT), conforme o cargo"
+  },
+  {
+   "termos": [
+    "especialista em laboratorio",
+    "especialista de laboratorio"
+   ],
+   "nome": "Especialista em Laboratório",
+   "resumo": "Profissional de nível superior que apoia pesquisas e aulas em laboratórios da universidade/instituto: planeja e executa experimentos, opera equipamentos e orienta alunos, na área da especialidade do cargo.",
+   "requisito": "Ensino superior na área do cargo"
+  },
+  {
+   "termos": [
+    "tecnico bancario",
+    "escriturario",
+    "agente comercial"
+   ],
+   "nome": "Técnico Bancário / Escriturário",
+   "resumo": "Atende clientes na agência e por canais digitais, abre contas, vende produtos (crédito, seguros, investimentos), faz rotinas administrativas e de caixa.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "caixa executivo"
+   ],
+   "nome": "Caixa Executivo",
+   "resumo": "Faz recebimentos, pagamentos e conferência de numerário no caixa da agência, além de atendimento ao público.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "analista do banco central",
+    "analista bacen"
+   ],
+   "nome": "Analista do Banco Central",
+   "resumo": "Atua na regulação, supervisão do sistema financeiro, política monetária e gestão do Banco Central.",
+   "requisito": "Ensino superior em qualquer área (algumas áreas exigem formação específica)"
+  },
+  {
+   "termos": [
+    "escrevente tecnico judiciario",
+    "escrevente"
+   ],
+   "nome": "Escrevente Técnico Judiciário",
+   "resumo": "Trabalha nos cartórios e varas do Tribunal: movimenta processos no sistema, redige documentos e certidões, cumpre despachos e atende advogados e partes.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "tecnico judiciario"
+   ],
+   "nome": "Técnico Judiciário",
+   "resumo": "Apoio administrativo e processual nos tribunais: andamento de processos, atendimento, protocolo, rotinas de secretaria. Algumas especialidades (TI, segurança) têm funções próprias.",
+   "requisito": "Ensino médio completo (ou técnico, conforme a especialidade)"
+  },
+  {
+   "termos": [
+    "analista judiciario"
+   ],
+   "nome": "Analista Judiciário",
+   "resumo": "Atividades de nível superior nos tribunais: análise de processos, minutas de decisões, assessoria a juízes e gestão administrativa, conforme a área (judiciária, administrativa, TI, contabilidade).",
+   "requisito": "Ensino superior (Direito na área judiciária; outras áreas conforme a especialidade)"
+  },
+  {
+   "termos": [
+    "oficial de justica"
+   ],
+   "nome": "Oficial de Justiça",
+   "resumo": "Cumpre ordens judiciais fora do fórum: faz citações, intimações, penhoras e avaliações de bens, indo até os endereços das partes.",
+   "requisito": "Ensino superior (geralmente Direito)"
+  },
+  {
+   "termos": [
+    "juiz"
+   ],
+   "nome": "Juiz",
+   "resumo": "Julga processos e conduz audiências, decidindo conflitos conforme a lei.",
+   "requisito": "Bacharel em Direito + 3 anos de atividade jurídica"
+  },
+  {
+   "termos": [
+    "promotor"
+   ],
+   "nome": "Promotor de Justiça",
+   "resumo": "Defende a sociedade e a lei: acusa nos crimes, fiscaliza o cumprimento das leis e atua em causas coletivas.",
+   "requisito": "Bacharel em Direito + 3 anos de atividade jurídica"
+  },
+  {
+   "termos": [
+    "defensor publico",
+    "defensor"
+   ],
+   "nome": "Defensor Público",
+   "resumo": "Presta assistência jurídica gratuita a pessoas sem condições de pagar advogado.",
+   "requisito": "Bacharel em Direito (geralmente com prática jurídica)"
+  },
+  {
+   "termos": [
+    "procurador"
+   ],
+   "nome": "Procurador",
+   "resumo": "Advogado do órgão público: defende o ente em processos, dá pareceres jurídicos e cobra a dívida ativa.",
+   "requisito": "Bacharel em Direito com inscrição na OAB"
+  },
+  {
+   "termos": [
+    "advogado"
+   ],
+   "nome": "Advogado",
+   "resumo": "Atua na defesa jurídica do órgão, elabora pareceres, contratos e acompanha processos.",
+   "requisito": "Bacharel em Direito com inscrição na OAB"
+  },
+  {
+   "termos": [
+    "analista de promotoria",
+    "analista do ministerio publico",
+    "analista juridico"
+   ],
+   "nome": "Analista (Ministério Público/Jurídico)",
+   "resumo": "Apoia promotores e procuradores com pesquisa jurídica, minutas, análise de processos e investigações, conforme a área.",
+   "requisito": "Ensino superior (Direito ou a área do cargo)"
+  },
+  {
+   "termos": [
+    "auxiliar de promotoria",
+    "oficial de promotoria"
+   ],
+   "nome": "Auxiliar/Oficial de Promotoria",
+   "resumo": "Apoio administrativo nas promotorias: atendimento ao público, controle de processos e documentos.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "agente de policia judicial"
+   ],
+   "nome": "Agente de Polícia Judicial",
+   "resumo": "Faz a segurança de magistrados, servidores e instalações dos tribunais.",
+   "requisito": "Ensino superior (algumas seleções pedem CNH)"
+  },
+  {
+   "termos": [
+    "analista legislativo"
+   ],
+   "nome": "Analista Legislativo",
+   "resumo": "Assessoria técnica ao Poder Legislativo: elaboração de leis, consultoria, orçamento, comunicação e gestão, conforme a especialidade.",
+   "requisito": "Ensino superior na área da especialidade"
+  },
+  {
+   "termos": [
+    "tecnico legislativo",
+    "assistente legislativo"
+   ],
+   "nome": "Técnico/Assistente Legislativo",
+   "resumo": "Apoio administrativo na Câmara/Assembleia: protocolo, sessões, atas, documentos e atendimento.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "controlador interno",
+    "auditor de controle interno"
+   ],
+   "nome": "Controlador Interno",
+   "resumo": "Fiscaliza contas, contratos e licitações do órgão, verificando se o dinheiro público é usado conforme a lei.",
+   "requisito": "Ensino superior (Contabilidade, Direito, Economia ou Administração)"
+  },
+  {
+   "termos": [
+    "auditor fiscal",
+    "auditor-fiscal"
+   ],
+   "nome": "Auditor Fiscal",
+   "resumo": "Fiscaliza empresas e pessoas para cobrar tributos, faz autuações, analisa declarações e combate a sonegação.",
+   "requisito": "Ensino superior em qualquer área"
+  },
+  {
+   "termos": [
+    "fiscal de tributos",
+    "agente fiscal",
+    "fiscal tributario",
+    "agente de tributos"
+   ],
+   "nome": "Fiscal de Tributos",
+   "resumo": "Fiscaliza o pagamento de impostos municipais/estaduais (ISS, IPTU, ICMS), emite notificações e autos de infração.",
+   "requisito": "Ensino médio ou superior, conforme o edital"
+  },
+  {
+   "termos": [
+    "auditor de controle externo"
+   ],
+   "nome": "Auditor de Controle Externo",
+   "resumo": "Audita as contas de prefeituras, órgãos e contratos públicos para o Tribunal de Contas.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "analista tributario"
+   ],
+   "nome": "Analista Tributário",
+   "resumo": "Apoio às atividades de fiscalização e arrecadação de tributos, análise de processos e atendimento ao contribuinte.",
+   "requisito": "Ensino superior em qualquer área"
+  },
+  {
+   "termos": [
+    "analista em planejamento",
+    "analista de planejamento",
+    "orcamento e financas"
+   ],
+   "nome": "Analista de Planejamento e Orçamento",
+   "resumo": "Elabora e acompanha o orçamento público, planejamento financeiro e avaliação de políticas públicas.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "fiscal de obras",
+    "fiscal de posturas",
+    "fiscal sanitario",
+    "fiscal de vigilancia sanitaria",
+    "agente de fiscalizacao",
+    "fiscal ambiental",
+    "fiscal"
+   ],
+   "nome": "Fiscal",
+   "resumo": "Fiscaliza o cumprimento das leis e normas (obras, comércio, saúde, meio ambiente ou profissão), faz vistorias, notificações e autuações.",
+   "requisito": "Ensino médio ou superior, conforme a área"
+  },
+  {
+   "termos": [
+    "assistente administrativo",
+    "auxiliar administrativo",
+    "agente administrativo",
+    "oficial administrativo",
+    "assistente de administracao",
+    "auxiliar de secretaria",
+    "tecnico administrativo"
+   ],
+   "nome": "Assistente/Auxiliar Administrativo",
+   "resumo": "Rotinas de escritório: atendimento ao público, digitação e organização de documentos, protocolo, arquivo, controle de materiais e apoio aos setores.",
+   "requisito": "Ensino médio completo (auxiliar às vezes aceita fundamental)"
+  },
+  {
+   "termos": [
+    "analista administrativo",
+    "administrador",
+    "analista de gestao",
+    "assistente de gestao",
+    "especialista em gestao"
+   ],
+   "nome": "Analista Administrativo / Administrador",
+   "resumo": "Planejamento e gestão: compras e licitações, contratos, recursos humanos, orçamento, processos internos e relatórios gerenciais.",
+   "requisito": "Ensino superior (Administração ou qualquer área, conforme o edital)"
+  },
+  {
+   "termos": [
+    "recepcionista",
+    "telefonista",
+    "atendente"
+   ],
+   "nome": "Recepcionista / Atendente",
+   "resumo": "Recebe e orienta o público, atende telefone, agenda e encaminha pessoas aos setores.",
+   "requisito": "Ensino fundamental ou médio completo"
+  },
+  {
+   "termos": [
+    "secretario escolar",
+    "secretaria escolar"
+   ],
+   "nome": "Secretário Escolar",
+   "resumo": "Cuida da documentação da escola: matrículas, históricos, transferências, diários e registros dos alunos.",
+   "requisito": "Ensino médio completo (às vezes técnico em secretaria escolar)"
+  },
+  {
+   "termos": [
+    "almoxarife"
+   ],
+   "nome": "Almoxarife",
+   "resumo": "Recebe, guarda e controla a saída de materiais e estoques do órgão.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "contador",
+    "tecnico em contabilidade",
+    "tecnico contabil"
+   ],
+   "nome": "Contador / Técnico em Contabilidade",
+   "resumo": "Faz a contabilidade pública: registros, balanços, prestação de contas, folha e controle orçamentário.",
+   "requisito": "Contador: superior em Ciências Contábeis + CRC; técnico: curso técnico em Contabilidade"
+  },
+  {
+   "termos": [
+    "economista"
+   ],
+   "nome": "Economista",
+   "resumo": "Análises econômicas, estudos de custos, orçamento e avaliação de projetos.",
+   "requisito": "Ensino superior em Economia + registro no Corecon"
+  },
+  {
+   "termos": [
+    "tesoureiro"
+   ],
+   "nome": "Tesoureiro",
+   "resumo": "Controla pagamentos, recebimentos e contas bancárias do órgão.",
+   "requisito": "Ensino médio ou superior, conforme o edital"
+  },
+  {
+   "termos": [
+    "bibliotecario"
+   ],
+   "nome": "Bibliotecário",
+   "resumo": "Organiza o acervo, cataloga livros e documentos e atende usuários da biblioteca.",
+   "requisito": "Ensino superior em Biblioteconomia + registro no CRB"
+  },
+  {
+   "termos": [
+    "arquivista"
+   ],
+   "nome": "Arquivista",
+   "resumo": "Organiza, conserva e controla os documentos e arquivos do órgão.",
+   "requisito": "Ensino superior em Arquivologia"
+  },
+  {
+   "termos": [
+    "jornalista",
+    "assessor de comunicacao",
+    "analista de comunicacao"
+   ],
+   "nome": "Jornalista / Comunicação",
+   "resumo": "Produz notícias, conteúdos para site e redes sociais, assessoria de imprensa e comunicação institucional.",
+   "requisito": "Ensino superior em Jornalismo/Comunicação"
+  },
+  {
+   "termos": [
+    "previdenciario"
+   ],
+   "nome": "Analista/Assistente Previdenciário",
+   "resumo": "Atua no instituto de previdência dos servidores: concessão de aposentadorias e pensões, cálculos e atendimento aos segurados.",
+   "requisito": "Assistente: ensino médio; analista: ensino superior"
+  },
+  {
+   "termos": [
+    "tecnico do seguro social"
+   ],
+   "nome": "Técnico do Seguro Social (INSS)",
+   "resumo": "Atende o cidadão e analisa pedidos de aposentadoria, pensão, auxílios e outros benefícios do INSS.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "analista de sistemas",
+    "analista de tecnologia da informacao",
+    "analista de ti",
+    "desenvolvimento de sistemas",
+    "analise de sistemas",
+    "programador",
+    "analista de informatica",
+    "engenheiro de software"
+   ],
+   "nome": "Analista de TI / Sistemas",
+   "resumo": "Desenvolve e mantém sistemas, bancos de dados e infraestrutura de tecnologia, além de dar suporte técnico.",
+   "requisito": "Ensino superior na área de TI"
+  },
+  {
+   "termos": [
+    "tecnico em informatica",
+    "tecnico de informatica",
+    "suporte tecnico",
+    "tecnico de tecnologia da informacao",
+    "tecnico em tecnologia da informacao",
+    "tecnologia da informacao"
+   ],
+   "nome": "Técnico em Informática / TI",
+   "resumo": "Suporte a usuários, manutenção de computadores e redes, instalação de programas e apoio aos sistemas.",
+   "requisito": "Ensino médio + curso técnico em Informática (ou área de TI)"
+  },
+  {
+   "termos": [
+    "digitador"
+   ],
+   "nome": "Digitador",
+   "resumo": "Digita e confere dados, documentos e cadastros nos sistemas do órgão.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "professor de educacao basica i",
+    "peb i",
+    "professor de educacao infantil",
+    "professor de ensino fundamental i",
+    "professor de series iniciais",
+    "professor de anos iniciais",
+    "professor adjunto de educacao infantil",
+    "professor de educacao basica infantil",
+    "professor pedagogo"
+   ],
+   "nome": "Professor de Educação Infantil / Anos Iniciais",
+   "resumo": "Dá aulas para crianças da creche, pré-escola ou do 1º ao 5º ano: planeja atividades, alfabetiza, avalia e acompanha o desenvolvimento dos alunos.",
+   "requisito": "Licenciatura em Pedagogia (ou Normal Superior)"
+  },
+  {
+   "termos": [
+    "professor de educacao basica ii",
+    "peb ii",
+    "professor de ensino fundamental ii"
+   ],
+   "nome": "Professor de Educação Básica II",
+   "resumo": "Dá aulas de uma disciplina específica (Português, Matemática, Ciências, etc.) do 6º ao 9º ano ou ensino médio.",
+   "requisito": "Licenciatura na disciplina"
+  },
+  {
+   "termos": [
+    "professor de educacao fisica",
+    "educador fisico",
+    "profissional de educacao fisica"
+   ],
+   "nome": "Professor/Profissional de Educação Física",
+   "resumo": "Aulas e atividades físicas e esportivas em escolas, academias públicas ou programas de saúde.",
+   "requisito": "Ensino superior em Educação Física + registro no CREF"
+  },
+  {
+   "termos": [
+    "professor substituto",
+    "professor temporario"
+   ],
+   "nome": "Professor Substituto/Temporário",
+   "resumo": "Dá aulas por tempo determinado, substituindo professores afastados.",
+   "requisito": "Licenciatura ou graduação na área (às vezes mestrado)"
+  },
+  {
+   "termos": [
+    "professor do ensino basico, tecnico e tecnologico",
+    "professor ebtt",
+    "professor de magisterio superior",
+    "professor efetivo",
+    "docente"
+   ],
+   "nome": "Professor (instituição federal)",
+   "resumo": "Dá aulas, orienta alunos e participa de projetos de pesquisa e extensão em escola/instituto/universidade federal.",
+   "requisito": "Graduação na área; muitas vagas pedem mestrado ou doutorado"
+  },
+  {
+   "termos": [
+    "professor"
+   ],
+   "nome": "Professor",
+   "resumo": "Planeja e ministra aulas, avalia os alunos e participa das atividades pedagógicas da escola.",
+   "requisito": "Licenciatura na área de atuação"
+  },
+  {
+   "termos": [
+    "coordenador pedagogico",
+    "supervisor escolar",
+    "supervisor de ensino",
+    "orientador educacional",
+    "diretor de escola",
+    "pedagogo"
+   ],
+   "nome": "Coordenador/Supervisor Pedagógico",
+   "resumo": "Orienta professores, organiza o planejamento pedagógico, acompanha o aprendizado e a gestão da escola.",
+   "requisito": "Pedagogia ou licenciatura + experiência docente"
+  },
+  {
+   "termos": [
+    "monitor de transporte escolar",
+    "monitor escolar",
+    "inspetor de alunos",
+    "auxiliar de classe",
+    "auxiliar escolar",
+    "assistente de alunos",
+    "agente de apoio escolar",
+    "cuidador",
+    "auxiliar de desenvolvimento infantil",
+    "atendente de educacao",
+    "auxiliar de creche",
+    "agente educativo",
+    "auxiliar de docente"
+   ],
+   "nome": "Monitor / Auxiliar Escolar",
+   "resumo": "Acompanha e cuida dos alunos (no transporte, recreio, alimentação e higiene) e apoia os professores na rotina da escola.",
+   "requisito": "Ensino fundamental ou médio completo"
+  },
+  {
+   "termos": [
+    "interprete de libras",
+    "tradutor e interprete"
+   ],
+   "nome": "Intérprete de Libras",
+   "resumo": "Traduz e interpreta a Língua Brasileira de Sinais para alunos/pessoas surdas.",
+   "requisito": "Ensino médio ou superior + certificação em Libras"
+  },
+  {
+   "termos": [
+    "medico"
+   ],
+   "nome": "Médico",
+   "resumo": "Atende pacientes, faz diagnósticos, prescreve tratamentos e acompanha a saúde da população na especialidade do cargo.",
+   "requisito": "Medicina + CRM (especialistas: residência ou título)"
+  },
+  {
+   "termos": [
+    "enfermeiro"
+   ],
+   "nome": "Enfermeiro",
+   "resumo": "Coordena a equipe de enfermagem, faz consultas de enfermagem, procedimentos, vacinas e cuidado de pacientes.",
+   "requisito": "Ensino superior em Enfermagem + Coren"
+  },
+  {
+   "termos": [
+    "tecnico de enfermagem",
+    "tecnico em enfermagem",
+    "auxiliar de enfermagem"
+   ],
+   "nome": "Técnico/Auxiliar de Enfermagem",
+   "resumo": "Cuida diretamente dos pacientes: medicação, curativos, sinais vitais, vacinas e apoio aos enfermeiros.",
+   "requisito": "Curso técnico (ou auxiliar) de Enfermagem + Coren"
+  },
+  {
+   "termos": [
+    "agente comunitario de saude"
+   ],
+   "nome": "Agente Comunitário de Saúde",
+   "resumo": "Visita as famílias do bairro, faz cadastro, orienta sobre saúde e acompanha gestantes, crianças e doentes crônicos.",
+   "requisito": "Ensino médio completo e morar na área de atuação"
+  },
+  {
+   "termos": [
+    "agente de combate as endemias",
+    "agente de endemias",
+    "agente de saude"
+   ],
+   "nome": "Agente de Combate às Endemias",
+   "resumo": "Visita imóveis para combater focos de mosquitos e outras doenças (dengue, etc.) e orienta a população.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "cirurgiao dentista",
+    "dentista",
+    "odontologo"
+   ],
+   "nome": "Cirurgião-Dentista",
+   "resumo": "Atende pacientes na rede pública de saúde: prevenção, tratamentos e procedimentos odontológicos.",
+   "requisito": "Odontologia + CRO"
+  },
+  {
+   "termos": [
+    "auxiliar de saude bucal",
+    "auxiliar de consultorio dentario",
+    "tecnico em saude bucal"
+   ],
+   "nome": "Auxiliar/Técnico em Saúde Bucal",
+   "resumo": "Auxilia o dentista nos atendimentos, prepara materiais e faz ações de prevenção.",
+   "requisito": "Curso de ASB/TSB + CRO"
+  },
+  {
+   "termos": [
+    "farmaceutico",
+    "bioquimico"
+   ],
+   "nome": "Farmacêutico",
+   "resumo": "Cuida da farmácia/laboratório: dispensação de medicamentos, controle de estoque e análises clínicas.",
+   "requisito": "Farmácia + CRF"
+  },
+  {
+   "termos": [
+    "atendente de farmacia",
+    "auxiliar de farmacia"
+   ],
+   "nome": "Auxiliar de Farmácia",
+   "resumo": "Entrega e controla medicamentos e apoia o farmacêutico.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "fisioterapeuta"
+   ],
+   "nome": "Fisioterapeuta",
+   "resumo": "Reabilitação física de pacientes: avaliação, exercícios e tratamentos.",
+   "requisito": "Fisioterapia + Crefito"
+  },
+  {
+   "termos": [
+    "fonoaudiologo"
+   ],
+   "nome": "Fonoaudiólogo",
+   "resumo": "Atende distúrbios de fala, audição, voz e deglutição.",
+   "requisito": "Fonoaudiologia + CRFa"
+  },
+  {
+   "termos": [
+    "nutricionista"
+   ],
+   "nome": "Nutricionista",
+   "resumo": "Planeja cardápios (merenda escolar, hospitais) e orienta a alimentação de pacientes e alunos.",
+   "requisito": "Nutrição + CRN"
+  },
+  {
+   "termos": [
+    "psicologo"
+   ],
+   "nome": "Psicólogo",
+   "resumo": "Atendimento psicológico, avaliações e acompanhamento em saúde, assistência social ou educação.",
+   "requisito": "Psicologia + CRP"
+  },
+  {
+   "termos": [
+    "terapeuta ocupacional"
+   ],
+   "nome": "Terapeuta Ocupacional",
+   "resumo": "Ajuda pacientes a recuperar a autonomia nas atividades do dia a dia.",
+   "requisito": "Terapia Ocupacional + Crefito"
+  },
+  {
+   "termos": [
+    "tecnico em radiologia"
+   ],
+   "nome": "Técnico em Radiologia",
+   "resumo": "Faz exames de raio-X e imagem.",
+   "requisito": "Curso técnico em Radiologia + CRTR"
+  },
+  {
+   "termos": [
+    "tecnico de laboratorio de analises clinicas",
+    "tecnico em analises clinicas"
+   ],
+   "nome": "Técnico em Análises Clínicas",
+   "resumo": "Coleta e processa amostras para exames laboratoriais.",
+   "requisito": "Curso técnico na área"
+  },
+  {
+   "termos": [
+    "medico veterinario",
+    "veterinario"
+   ],
+   "nome": "Médico Veterinário",
+   "resumo": "Vigilância sanitária e zoonoses, inspeção de alimentos de origem animal e cuidado com animais.",
+   "requisito": "Medicina Veterinária + CRMV"
+  },
+  {
+   "termos": [
+    "biomedico",
+    "biologo"
+   ],
+   "nome": "Biomédico/Biólogo",
+   "resumo": "Análises laboratoriais, pesquisas e trabalhos ambientais/sanitários.",
+   "requisito": "Graduação na área + conselho"
+  },
+  {
+   "termos": [
+    "socorrista",
+    "condutor socorrista",
+    "motorista socorrista"
+   ],
+   "nome": "Condutor Socorrista (SAMU)",
+   "resumo": "Dirige ambulâncias e presta primeiros socorros nos atendimentos de urgência.",
+   "requisito": "Ensino médio + CNH D + curso de condutor de emergência"
+  },
+  {
+   "termos": [
+    "assistente social"
+   ],
+   "nome": "Assistente Social",
+   "resumo": "Atende famílias em vulnerabilidade, faz visitas, encaminha a benefícios e programas sociais (CRAS, CREAS, saúde).",
+   "requisito": "Serviço Social + CRESS"
+  },
+  {
+   "termos": [
+    "orientador social",
+    "educador social",
+    "visitador",
+    "entrevistador social",
+    "cadastrador"
+   ],
+   "nome": "Orientador/Educador Social",
+   "resumo": "Desenvolve atividades com crianças, jovens e famílias em programas sociais e faz cadastros e visitas.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "conselheiro tutelar"
+   ],
+   "nome": "Conselheiro Tutelar",
+   "resumo": "Protege os direitos de crianças e adolescentes, atendendo denúncias e aplicando medidas.",
+   "requisito": "Eleito pela comunidade (ensino médio, idade mínima)"
+  },
+  {
+   "termos": [
+    "soldado",
+    "praca",
+    "aluno soldado"
+   ],
+   "nome": "Soldado (Polícia Militar / Bombeiros)",
+   "resumo": "Policiamento ostensivo nas ruas (PM) ou combate a incêndios e salvamentos (Bombeiros), após curso de formação.",
+   "requisito": "Ensino médio ou superior, idade e altura mínimas, teste físico"
+  },
+  {
+   "termos": [
+    "oficial bombeiro",
+    "oficial da policia militar",
+    "aluno oficial",
+    "cadete"
+   ],
+   "nome": "Oficial (PM / Bombeiros)",
+   "resumo": "Comanda tropas e operações após a academia de formação de oficiais.",
+   "requisito": "Ensino superior (muitas vezes Direito) + teste físico"
+  },
+  {
+   "termos": [
+    "delegado"
+   ],
+   "nome": "Delegado de Polícia",
+   "resumo": "Chefia as investigações e a delegacia, preside inquéritos e decide sobre prisões em flagrante.",
+   "requisito": "Bacharel em Direito (alguns estados exigem prática jurídica)"
+  },
+  {
+   "termos": [
+    "investigador",
+    "agente de policia",
+    "agente policial",
+    "escrivao"
+   ],
+   "nome": "Investigador / Escrivão / Agente de Polícia",
+   "resumo": "Investigações, diligências, oitivas e registro de procedimentos policiais.",
+   "requisito": "Ensino superior + teste físico e avaliação psicológica"
+  },
+  {
+   "termos": [
+    "perito"
+   ],
+   "nome": "Perito",
+   "resumo": "Analisa locais de crime, documentos, corpos ou vestígios e emite laudos técnicos.",
+   "requisito": "Ensino superior na área da perícia"
+  },
+  {
+   "termos": [
+    "papiloscopista",
+    "atendente de necroterio",
+    "auxiliar de necropsia"
+   ],
+   "nome": "Papiloscopista / Auxiliar de Perícia",
+   "resumo": "Identificação de pessoas por impressões digitais ou apoio aos peritos e médicos legistas.",
+   "requisito": "Ensino médio ou superior, conforme o cargo"
+  },
+  {
+   "termos": [
+    "policial rodoviario federal"
+   ],
+   "nome": "Policial Rodoviário Federal",
+   "resumo": "Patrulha as rodovias federais, fiscaliza o trânsito e combate crimes nas estradas.",
+   "requisito": "Ensino superior + CNH B + teste físico"
+  },
+  {
+   "termos": [
+    "guarda civil",
+    "guarda municipal",
+    "guarda"
+   ],
+   "nome": "Guarda Municipal",
+   "resumo": "Protege prédios, praças e serviços da cidade, faz patrulhamento preventivo e apoio ao trânsito e à população.",
+   "requisito": "Ensino médio completo + teste físico e psicológico"
+  },
+  {
+   "termos": [
+    "agente de transito",
+    "agente estadual de transito",
+    "agente de mobilidade",
+    "agente municipal de transito",
+    "educador de transito",
+    "fiscal de transito"
+   ],
+   "nome": "Agente de Trânsito",
+   "resumo": "Fiscaliza e organiza o trânsito, aplica multas e orienta motoristas e pedestres.",
+   "requisito": "Ensino médio ou superior + CNH"
+  },
+  {
+   "termos": [
+    "agente penitenciario",
+    "policial penal",
+    "agente de seguranca penitenciaria",
+    "agente socioeducativo"
+   ],
+   "nome": "Policial Penal / Agente Socioeducativo",
+   "resumo": "Faz a custódia e a segurança de presos ou de adolescentes internados.",
+   "requisito": "Ensino médio ou superior + teste físico"
+  },
+  {
+   "termos": [
+    "vigia",
+    "vigilante",
+    "porteiro",
+    "agente de seguranca"
+   ],
+   "nome": "Vigia / Porteiro",
+   "resumo": "Controla a entrada de pessoas e protege o patrimônio dos prédios públicos, inclusive em turnos noturnos.",
+   "requisito": "Ensino fundamental ou médio"
+  },
+  {
+   "termos": [
+    "brigadista",
+    "bombeiro civil"
+   ],
+   "nome": "Brigadista / Bombeiro Civil",
+   "resumo": "Prevenção e combate a incêndios e primeiros socorros.",
+   "requisito": "Ensino médio + curso de brigadista"
+  },
+  {
+   "termos": [
+    "militar",
+    "servico militar",
+    "marinha",
+    "temporario"
+   ],
+   "nome": "Militar Temporário",
+   "resumo": "Serviço militar por tempo determinado nas Forças Armadas, na área de formação do candidato.",
+   "requisito": "Conforme a área (médio, técnico ou superior)"
+  },
+  {
+   "termos": [
+    "engenheiro civil"
+   ],
+   "nome": "Engenheiro Civil",
+   "resumo": "Projeta, orça e fiscaliza obras públicas (prédios, ruas, pontes, saneamento).",
+   "requisito": "Engenharia Civil + CREA"
+  },
+  {
+   "termos": [
+    "engenheiro eletricista",
+    "engenheiro eletrico"
+   ],
+   "nome": "Engenheiro Eletricista",
+   "resumo": "Projetos e manutenção de instalações elétricas e iluminação pública.",
+   "requisito": "Engenharia Elétrica + CREA"
+  },
+  {
+   "termos": [
+    "engenheiro ambiental",
+    "engenheiro florestal",
+    "engenheiro agronomo",
+    "agronomo"
+   ],
+   "nome": "Engenheiro (Ambiental/Florestal/Agrônomo)",
+   "resumo": "Licenciamento e fiscalização ambiental, projetos rurais e assistência técnica.",
+   "requisito": "Graduação na área + CREA"
+  },
+  {
+   "termos": [
+    "engenheiro de seguranca do trabalho",
+    "tecnico em seguranca do trabalho",
+    "tecnico de seguranca do trabalho"
+   ],
+   "nome": "Segurança do Trabalho",
+   "resumo": "Previne acidentes, inspeciona ambientes e treina servidores em segurança.",
+   "requisito": "Técnico ou engenheiro de segurança do trabalho"
+  },
+  {
+   "termos": [
+    "engenheiro"
+   ],
+   "nome": "Engenheiro",
+   "resumo": "Projetos, orçamentos, fiscalização de obras e serviços técnicos na área de formação.",
+   "requisito": "Engenharia na área + CREA"
+  },
+  {
+   "termos": [
+    "arquiteto"
+   ],
+   "nome": "Arquiteto",
+   "resumo": "Projetos de prédios e espaços públicos, urbanismo e aprovação de projetos.",
+   "requisito": "Arquitetura e Urbanismo + CAU"
+  },
+  {
+   "termos": [
+    "tecnico em edificacoes",
+    "desenhista",
+    "topografo",
+    "tecnico em agrimensura"
+   ],
+   "nome": "Técnico em Edificações / Desenhista / Topógrafo",
+   "resumo": "Apoio a projetos e obras: desenhos técnicos, medições, levantamentos e fiscalização.",
+   "requisito": "Curso técnico na área"
+  },
+  {
+   "termos": [
+    "tecnico agricola",
+    "tecnico em agropecuaria",
+    "tecnico agropecuario",
+    "extensionista"
+   ],
+   "nome": "Técnico Agrícola / Agropecuária",
+   "resumo": "Assistência técnica a produtores rurais, programas agrícolas e fiscalização.",
+   "requisito": "Curso técnico em Agropecuária"
+  },
+  {
+   "termos": [
+    "tecnico em meio ambiente",
+    "analista ambiental",
+    "fiscal ambiental",
+    "agente ambiental"
+   ],
+   "nome": "Meio Ambiente",
+   "resumo": "Fiscalização e licenciamento ambiental, educação ambiental e controle de poluição.",
+   "requisito": "Técnico ou superior na área ambiental"
+  },
+  {
+   "termos": [
+    "metroviario",
+    "agente de estacao",
+    "operador de trem"
+   ],
+   "nome": "Agente/Operador Metroviário",
+   "resumo": "Opera trens e estações e atende os passageiros do metrô/trem urbano.",
+   "requisito": "Ensino médio ou técnico"
+  },
+  {
+   "termos": [
+    "motorista"
+   ],
+   "nome": "Motorista",
+   "resumo": "Dirige veículos oficiais (carros, ônibus escolares, caminhões ou ambulâncias), cuidando da manutenção básica e da segurança dos passageiros.",
+   "requisito": "Ensino fundamental + CNH (categoria conforme o veículo, geralmente D)"
+  },
+  {
+   "termos": [
+    "operador de maquinas",
+    "operador de maquina",
+    "operador de equipamentos",
+    "tratorista"
+   ],
+   "nome": "Operador de Máquinas",
+   "resumo": "Opera retroescavadeira, motoniveladora, trator e outras máquinas em obras e estradas.",
+   "requisito": "Ensino fundamental + CNH (geralmente C ou D)"
+  },
+  {
+   "termos": [
+    "auxiliar de servicos gerais",
+    "servente",
+    "agente de servicos gerais",
+    "auxiliar de limpeza",
+    "faxineiro",
+    "zelador",
+    "agente de servicos bracais",
+    "trabalhador bracal",
+    "gari",
+    "coletor",
+    "auxiliar operacional",
+    "agente operacional",
+    "servicos de limpeza",
+    "servicos gerais"
+   ],
+   "nome": "Auxiliar de Serviços Gerais",
+   "resumo": "Limpeza e conservação de prédios e espaços públicos, pequenos reparos, carga e descarga e apoio às equipes.",
+   "requisito": "Ensino fundamental (às vezes incompleto)"
+  },
+  {
+   "termos": [
+    "merendeira",
+    "merendeiro",
+    "cozinheiro",
+    "cozinheira",
+    "auxiliar de cozinha",
+    "copeiro",
+    "copeira"
+   ],
+   "nome": "Merendeira / Cozinheiro",
+   "resumo": "Prepara e serve as refeições (merenda escolar, creches, hospitais) e cuida da limpeza da cozinha.",
+   "requisito": "Ensino fundamental"
+  },
+  {
+   "termos": [
+    "eletricista"
+   ],
+   "nome": "Eletricista",
+   "resumo": "Instalação e manutenção elétrica em prédios públicos e iluminação.",
+   "requisito": "Ensino fundamental/médio + curso de eletricista (NR-10)"
+  },
+  {
+   "termos": [
+    "pedreiro",
+    "carpinteiro",
+    "pintor",
+    "encanador",
+    "bombeiro hidraulico",
+    "serralheiro",
+    "soldador",
+    "marceneiro",
+    "calceteiro",
+    "oficial de manutencao"
+   ],
+   "nome": "Profissional de Manutenção e Obras",
+   "resumo": "Executa obras e reparos (alvenaria, pintura, hidráulica, carpintaria) em prédios e vias públicas.",
+   "requisito": "Ensino fundamental"
+  },
+  {
+   "termos": [
+    "mecanico"
+   ],
+   "nome": "Mecânico",
+   "resumo": "Manutenção e conserto de veículos e máquinas da frota pública.",
+   "requisito": "Ensino fundamental/médio + experiência"
+  },
+  {
+   "termos": [
+    "jardineiro",
+    "auxiliar de jardinagem"
+   ],
+   "nome": "Jardineiro",
+   "resumo": "Cuida de praças, jardins e áreas verdes.",
+   "requisito": "Ensino fundamental"
+  },
+  {
+   "termos": [
+    "coveiro",
+    "sepultador"
+   ],
+   "nome": "Coveiro / Sepultador",
+   "resumo": "Sepultamentos e manutenção dos cemitérios municipais.",
+   "requisito": "Ensino fundamental"
+  },
+  {
+   "termos": [
+    "lavadeira",
+    "costureira"
+   ],
+   "nome": "Lavadeira / Costureira",
+   "resumo": "Lavagem e conserto de roupas e enxovais (hospitais, creches).",
+   "requisito": "Ensino fundamental"
+  },
+  {
+   "termos": [
+    "musico",
+    "instrumentista",
+    "maestro",
+    "regente",
+    "professor de musica",
+    "professor de piano",
+    "professor de violao"
+   ],
+   "nome": "Músico / Professor de Música",
+   "resumo": "Toca em orquestras e bandas públicas ou ensina instrumentos em escolas de música.",
+   "requisito": "Formação ou experiência musical comprovada"
+  },
+  {
+   "termos": [
+    "monitor cultural",
+    "agente cultural",
+    "educador artistico"
+   ],
+   "nome": "Monitor/Agente Cultural",
+   "resumo": "Organiza oficinas, eventos e atividades culturais.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "assistente tecnico administrativo",
+    "agente de fiscalizacao",
+    "fiscal do conselho"
+   ],
+   "nome": "Assistente/Fiscal de Conselho Profissional",
+   "resumo": "Atendimento a profissionais registrados, rotinas administrativas ou fiscalização do exercício da profissão.",
+   "requisito": "Ensino médio (assistente) ou superior (fiscal)"
+  },
+  {
+   "termos": [
+    "especialista em regulacao",
+    "analista de regulacao",
+    "tecnico em regulacao"
+   ],
+   "nome": "Regulação (agências)",
+   "resumo": "Fiscaliza e regula setores como energia, telecomunicações, saúde suplementar ou transportes.",
+   "requisito": "Ensino superior (técnico: médio)"
+  },
+  {
+   "termos": [
+    "pesquisador",
+    "tecnologista"
+   ],
+   "nome": "Pesquisador / Tecnologista",
+   "resumo": "Pesquisa científica e desenvolvimento tecnológico em institutos públicos.",
+   "requisito": "Graduação + mestrado/doutorado, conforme o nível"
+  },
+  {
+   "termos": [
+    "analista",
+    "especialista",
+    "tecnico de nivel superior"
+   ],
+   "nome": "Analista",
+   "resumo": "Atividades técnicas de nível superior na área da especialidade do cargo (planejamento, análise de processos, projetos e pareceres).",
+   "requisito": "Ensino superior na área do cargo"
+  },
+  {
+   "termos": [
+    "tecnico",
+    "assistente"
+   ],
+   "nome": "Técnico / Assistente",
+   "resumo": "Apoio técnico ou administrativo aos setores do órgão, na área da especialidade do cargo.",
+   "requisito": "Ensino médio ou técnico na área"
+  },
+  {
+   "termos": [
+    "auxiliar",
+    "agente"
+   ],
+   "nome": "Auxiliar / Agente",
+   "resumo": "Apoio operacional e administrativo às equipes do órgão.",
+   "requisito": "Ensino fundamental ou médio"
+  },
+  {
+   "termos": [
+    "estagio",
+    "estagiario"
+   ],
+   "nome": "Estágio",
+   "resumo": "Estágio remunerado para estudantes, com bolsa e carga horária reduzida.",
+   "requisito": "Estar matriculado em curso de nível médio, técnico ou superior"
+  },
+  {
+   "termos": [
+    "operador de maquinas pesadas"
+   ],
+   "nome": "Operador de Máquinas",
+   "resumo": "Opera retroescavadeira, motoniveladora, trator e outras máquinas em obras e estradas.",
+   "requisito": "Ensino fundamental + CNH (geralmente C ou D)"
+  },
+  {
+   "termos": [
+    "operador de caixa"
+   ],
+   "nome": "Operador de Caixa",
+   "resumo": "Recebe pagamentos, faz troco e fechamento de caixa e atende o público.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "operador de atividade logistica",
+    "operador logistico",
+    "auxiliar de logistica"
+   ],
+   "nome": "Operador de Logística",
+   "resumo": "Recebe, separa, armazena e expede materiais e mercadorias, controlando estoque.",
+   "requisito": "Ensino fundamental ou médio"
+  },
+  {
+   "termos": [
+    "operador de radio",
+    "radio operador",
+    "operador de comunicacoes"
+   ],
+   "nome": "Operador de Rádio/Comunicações",
+   "resumo": "Atende chamadas e opera rádio e sistemas de comunicação (ex.: serviços de emergência), repassando informações às equipes.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "operador de eta",
+    "operador de ete",
+    "operador de estacao",
+    "operador de tratamento",
+    "operador de saneamento"
+   ],
+   "nome": "Operador de Estação de Tratamento",
+   "resumo": "Opera e controla estações de tratamento de água ou esgoto: bombas, dosagem de produtos químicos e análises simples.",
+   "requisito": "Ensino médio ou técnico"
+  },
+  {
+   "termos": [
+    "operador"
+   ],
+   "nome": "Operador",
+   "resumo": "Opera máquinas, equipamentos ou sistemas do órgão (conforme o cargo: máquinas de obra, caixa, estação de tratamento, rádio, logística). O tipo exato está no nome completo do cargo no edital.",
+   "requisito": "Ensino fundamental ou médio, conforme o equipamento"
+  },
+  {
+   "termos": [
+    "psicopedagogo"
+   ],
+   "nome": "Psicopedagogo",
+   "resumo": "Avalia e acompanha alunos com dificuldades de aprendizagem e orienta professores e famílias.",
+   "requisito": "Pedagogia/Psicologia + especialização em Psicopedagogia"
+  },
+  {
+   "termos": [
+    "auditor de tributos",
+    "inspetor tributario",
+    "inspetor fiscal"
+   ],
+   "nome": "Auditor/Inspetor de Tributos",
+   "resumo": "Fiscaliza e cobra impostos do município/estado, analisa declarações e emite autos de infração.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "auditor federal de financas e controle",
+    "affc"
+   ],
+   "nome": "Auditor Federal de Finanças e Controle (CGU)",
+   "resumo": "Audita e fiscaliza o uso de recursos federais, avalia políticas públicas e combate a corrupção, na área da especialidade.",
+   "requisito": "Ensino superior (conforme a especialidade)"
+  },
+  {
+   "termos": [
+    "auditor"
+   ],
+   "nome": "Auditor",
+   "resumo": "Examina contas, contratos, processos e controles para verificar se seguem as leis e normas, emitindo relatórios.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "monitor de educacao infantil",
+    "monitor de creche",
+    "agente de educacao infantil"
+   ],
+   "nome": "Monitor de Educação Infantil",
+   "resumo": "Cuida das crianças na creche/pré-escola (alimentação, higiene, sono, recreação) e apoia as professoras.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "monitor de turismo",
+    "guia de turismo"
+   ],
+   "nome": "Monitor de Turismo",
+   "resumo": "Recebe e orienta visitantes, conduz passeios e informa sobre atrações da cidade.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "monitor"
+   ],
+   "nome": "Monitor",
+   "resumo": "Acompanha e orienta pessoas (alunos, crianças, visitantes ou usuários) em atividades do órgão, conforme a área do cargo.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "profissional de apoio",
+    "profissional de apoio escolar",
+    "acompanhante de aluno"
+   ],
+   "nome": "Profissional de Apoio Escolar",
+   "resumo": "Acompanha alunos com deficiência na escola (locomoção, higiene, alimentação e atividades).",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "ajudante",
+    "ajudante geral",
+    "ajudante de obras"
+   ],
+   "nome": "Ajudante",
+   "resumo": "Ajuda nas tarefas de obras, manutenção, carga e descarga e limpeza.",
+   "requisito": "Ensino fundamental (às vezes incompleto)"
+  },
+  {
+   "termos": [
+    "secretario de escola"
+   ],
+   "nome": "Secretário de Escola",
+   "resumo": "Cuida da documentação da escola: matrículas, históricos, transferências e registros dos alunos.",
+   "requisito": "Ensino médio (às vezes técnico em secretaria escolar)"
+  },
+  {
+   "termos": [
+    "secretario executivo"
+   ],
+   "nome": "Secretário Executivo",
+   "resumo": "Assessora diretores: agenda, documentos, reuniões, redação de ofícios e organização do setor.",
+   "requisito": "Ensino superior em Secretariado Executivo"
+  },
+  {
+   "termos": [
+    "mestre de obras",
+    "encarregado de obras"
+   ],
+   "nome": "Mestre de Obras",
+   "resumo": "Coordena equipes de pedreiros e serventes e acompanha a execução das obras.",
+   "requisito": "Ensino fundamental + experiência em obras"
+  },
+  {
+   "termos": [
+    "ouvidor"
+   ],
+   "nome": "Ouvidor",
+   "resumo": "Recebe reclamações, sugestões e denúncias da população e encaminha aos setores, cobrando respostas.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "controlador"
+   ],
+   "nome": "Controlador",
+   "resumo": "Controla e fiscaliza processos, contas ou serviços do órgão (ex.: controle interno), conforme o cargo.",
+   "requisito": "Ensino superior"
+  },
+  {
+   "termos": [
+    "oficial de administracao"
+   ],
+   "nome": "Oficial Administrativo",
+   "resumo": "Rotinas administrativas: documentos, protocolo, atendimento e apoio aos setores.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "oficial"
+   ],
+   "nome": "Oficial",
+   "resumo": "Cargo de apoio (administrativo, de justiça, de promotoria ou militar). O tipo exato está no nome completo do cargo no edital.",
+   "requisito": "Conforme o cargo"
+  },
+  {
+   "termos": [
+    "orientador de alunos"
+   ],
+   "nome": "Orientador/Inspetor de Alunos",
+   "resumo": "Acompanha os alunos na entrada, saída, intervalos e corredores e ajuda na disciplina e segurança.",
+   "requisito": "Ensino médio completo"
+  },
+  {
+   "termos": [
+    "supervisor de educacao basica"
+   ],
+   "nome": "Supervisor de Ensino",
+   "resumo": "Acompanha e orienta escolas e equipes pedagógicas da rede, avaliando o ensino.",
+   "requisito": "Licenciatura/Pedagogia + experiência docente"
+  },
+  {
+   "termos": [
+    "coordenador de transporte escolar"
+   ],
+   "nome": "Coordenador de Transporte Escolar",
+   "resumo": "Organiza rotas, horários e motoristas/monitores do transporte escolar.",
+   "requisito": "Ensino médio ou superior"
+  },
+  {
+   "termos": [
+    "coordenador"
+   ],
+   "nome": "Coordenador",
+   "resumo": "Coordena uma equipe ou programa do órgão, planejando e acompanhando as atividades.",
+   "requisito": "Ensino superior na área"
+  },
+  {
+   "termos": [
+    "supervisor"
+   ],
+   "nome": "Supervisor",
+   "resumo": "Supervisiona equipes e serviços do setor, orientando e controlando o trabalho.",
+   "requisito": "Conforme a área"
+  },
+  {
+   "termos": [
+    "assessor tecnico",
+    "assessor"
+   ],
+   "nome": "Assessor",
+   "resumo": "Assessora a direção ou o parlamento com estudos, pareceres e apoio técnico na área do cargo.",
+   "requisito": "Ensino superior na área"
+  },
+  {
+   "termos": [
+    "tecnologo"
+   ],
+   "nome": "Tecnólogo",
+   "resumo": "Profissional de nível superior tecnológico que executa atividades técnicas na área do curso.",
+   "requisito": "Curso superior de tecnologia na área"
+  },
+  {
+   "termos": [
+    "estatistico"
+   ],
+   "nome": "Estatístico",
+   "resumo": "Planeja pesquisas, analisa dados e produz indicadores e relatórios estatísticos.",
+   "requisito": "Estatística + CONRE"
+  },
+  {
+   "termos": [
+    "quimico"
+   ],
+   "nome": "Químico",
+   "resumo": "Faz análises químicas, controle de qualidade e trabalhos de laboratório.",
+   "requisito": "Química + CRQ"
+  },
+  {
+   "termos": [
+    "geologo"
+   ],
+   "nome": "Geólogo",
+   "resumo": "Estudos de solo, rochas, águas subterrâneas e riscos geológicos.",
+   "requisito": "Geologia + CREA"
+  },
+  {
+   "termos": [
+    "turismologo",
+    "analista de turismo"
+   ],
+   "nome": "Turismólogo",
+   "resumo": "Planeja e promove o turismo da cidade: eventos, roteiros, atendimento ao turista e projetos turísticos.",
+   "requisito": "Ensino superior em Turismo"
+  },
+  {
+   "termos": [
+    "maqueiro"
+   ],
+   "nome": "Maqueiro",
+   "resumo": "Transporta pacientes em macas e cadeiras de rodas dentro do hospital/unidade de saúde.",
+   "requisito": "Ensino fundamental ou médio"
+  },
+  {
+   "termos": [
+    "condutor de ambulancia",
+    "motorista de ambulancia"
+   ],
+   "nome": "Motorista de Ambulância",
+   "resumo": "Dirige ambulâncias no transporte de pacientes e em atendimentos de urgência, ajudando no embarque e desembarque.",
+   "requisito": "Ensino fundamental/médio + CNH D + curso de condutor de veículo de emergência"
+  }
+ ]
+}

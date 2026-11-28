@@ -1,0 +1,1713 @@
+{
+ "_explicacao": "Descrições gerais dos órgãos. O primeiro item cujo termo aparece no nome do órgão/título (sem acento, minúsculas) é usado. Pode editar e acrescentar.",
+ "orgaos": [
+  {
+   "termos": [
+    "colegio pedro ii"
+   ],
+   "resumo": "Escola federal de educação básica (do ensino infantil ao médio) com campi no Rio de Janeiro. Os concursos costumam ser para professores e técnicos administrativos em educação (assistente em administração, técnico de laboratório etc.).",
+   "areasTipicas": "Professores, técnicos administrativos em educação",
+   "cargosPrevistos": [
+    {
+     "nome": "Professor",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Assistente em Administração",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Laboratório",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico em Assuntos Educacionais",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "instituto federal",
+    "if ",
+    " ifsp",
+    "ifrj",
+    "ifmg",
+    "ifnmg",
+    "ifba",
+    "ifce",
+    "ifpe",
+    "ifrn",
+    "ifsc",
+    "ifrs",
+    "ifpr",
+    "ifg",
+    "ifpa",
+    "ifam",
+    "ifma",
+    "ifpi",
+    "ifpb",
+    "ifal",
+    "ifs ",
+    "ifto",
+    "ifro",
+    "ifac",
+    "ifap",
+    "ifrr",
+    "ifmt",
+    "ifms",
+    "ifes",
+    "iff",
+    "ifsul",
+    "ifc",
+    "ifb",
+    "ifgoiano",
+    "iftm",
+    "ifsuldeminas",
+    "ifsertao",
+    "iffar",
+    "iffluminense",
+    "ifb",
+    "ifgoiano"
+   ],
+   "resumo": "Instituto Federal: escola federal de ensino técnico, médio e superior. Os concursos são para professores (EBTT) e técnicos administrativos em educação.",
+   "areasTipicas": "Professores, técnicos administrativos",
+   "cargosPrevistos": [
+    {
+     "nome": "Professor EBTT",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Assistente em Administração",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Laboratório",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico em Assuntos Educacionais",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Auxiliar em Administração",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Assistente de Alunos",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "universidade federal",
+    "ufpe",
+    "ufrn",
+    "ufba",
+    "ufmg",
+    "ufrj",
+    "ufsc",
+    "ufrgs",
+    "ufpr",
+    "ufc",
+    "ufpa",
+    "ufam",
+    "ufjf",
+    "ufu",
+    "ufg",
+    "unifesp",
+    "unb",
+    "ufscar",
+    "ufsm",
+    "ufes",
+    "ufmt",
+    "ufms",
+    "ufpb",
+    "ufal",
+    "ufs ",
+    "ufpi",
+    "ufma",
+    "ufop",
+    "ufla",
+    "ufv",
+    "fade",
+    "copese",
+    "hospital universitario",
+    "ebserh"
+   ],
+   "resumo": "Universidade ou hospital universitário federal. Concursos para professores, técnicos administrativos (assistente em administração, técnico de laboratório, enfermagem) e profissionais de saúde.",
+   "areasTipicas": "Professores, técnicos administrativos, saúde",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente em Administração",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Laboratório",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico em Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista de Tecnologia da Informação",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Professor do Magistério Superior",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "universidade",
+    "usp",
+    "unicamp",
+    "unesp",
+    "uerj",
+    "uece",
+    "uneb",
+    "uem",
+    "uel",
+    "faculdade",
+    "fatec",
+    "centro paula souza",
+    "ceeteps"
+   ],
+   "resumo": "Instituição pública de ensino superior/técnico. Concursos para professores, técnicos e áreas administrativas.",
+   "areasTipicas": "Professores, técnicos",
+   "cargosPrevistos": [
+    {
+     "nome": "Professor",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Técnico de Laboratório",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Administrativo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "prefeitura",
+    "municipio de",
+    "secretaria municipal",
+    "sme ",
+    "sms "
+   ],
+   "resumo": "Prefeitura: administra a cidade (escolas, postos de saúde, obras, limpeza, assistência social). Os concursos costumam ter muitos cargos de vários níveis, de auxiliar de serviços a médico e professor.",
+   "areasTipicas": "Educação, saúde, administração, obras e serviços",
+   "cargosPrevistos": [
+    {
+     "nome": "Auxiliar de Serviços Gerais",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Motorista",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Agente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Agente Comunitário de Saúde",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Professor de Educação Infantil",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Professor de Ensino Fundamental I",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Assistente Social",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Psicólogo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Fiscal de Tributos",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "camara municipal",
+    "camara de vereadores",
+    "camara de",
+    "camara dos vereadores"
+   ],
+   "resumo": "Câmara Municipal: o Poder Legislativo da cidade, onde trabalham os vereadores. Concursos para áreas administrativas, legislativas, jurídicas (procurador) e de controle interno.",
+   "areasTipicas": "Administrativo, legislativo, jurídico",
+   "cargosPrevistos": [
+    {
+     "nome": "Auxiliar de Serviços Gerais",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Motorista",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Assistente Legislativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico em Informática",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Analista Legislativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Procurador Legislativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Contador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Controlador Interno",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "assembleia legislativa",
+    "alepa",
+    "alesp",
+    "alerj",
+    "almg",
+    "al mt",
+    "almt",
+    "alego",
+    "ale ",
+    "alba",
+    "alesc",
+    "alems",
+    "alepe",
+    "alece",
+    "alern",
+    "ales "
+   ],
+   "resumo": "Assembleia Legislativa: o Poder Legislativo do estado. Concursos para analistas e técnicos legislativos, procuradores e áreas de apoio.",
+   "areasTipicas": "Legislativo, jurídico, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Legislativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Legislativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Procurador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Consultor Legislativo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "camara dos deputados",
+    "senado"
+   ],
+   "resumo": "Poder Legislativo federal em Brasília. Concursos para analistas e técnicos legislativos, consultores e policiais legislativos.",
+   "areasTipicas": "Legislativo, consultoria, TI, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Legislativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Legislativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Consultor Legislativo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "tribunal de justica",
+    "tj ",
+    "magistratura",
+    "juiz substituto"
+   ],
+   "resumo": "Tribunal de Justiça: a Justiça estadual (fóruns e varas). Concursos para escrevente/técnico, analista, oficial de justiça e juiz.",
+   "areasTipicas": "Judiciário (cartórios, processos)",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Judiciário",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Judiciário",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Oficial de Justiça",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "tribunal regional federal",
+    "trf"
+   ],
+   "resumo": "Tribunal Regional Federal: a Justiça Federal da região. Concursos para técnico e analista judiciário, oficial de justiça e áreas de TI.",
+   "areasTipicas": "Judiciário federal",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Judiciário – Área Administrativa",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Judiciário – Área Judiciária",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Judiciário – Área Administrativa",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Judiciário – Oficial de Justiça Avaliador Federal",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "tribunal regional do trabalho",
+    "trt"
+   ],
+   "resumo": "Justiça do Trabalho da região. Concursos para técnico e analista judiciário e oficial de justiça.",
+   "areasTipicas": "Judiciário trabalhista",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Judiciário – Área Administrativa",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Judiciário – Área Judiciária",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Judiciário – Área Administrativa",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Judiciário – Oficial de Justiça Avaliador Federal",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "tribunal regional eleitoral",
+    "tre "
+   ],
+   "resumo": "Justiça Eleitoral do estado: organiza as eleições. Concursos para técnico e analista judiciário.",
+   "areasTipicas": "Judiciário eleitoral",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Judiciário – Área Administrativa",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Judiciário – Área Judiciária",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Judiciário – Área Administrativa",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "tribunal de contas",
+    "tce",
+    "tcm",
+    "tcu"
+   ],
+   "resumo": "Tribunal de Contas: fiscaliza como prefeituras e órgãos usam o dinheiro público. Concursos para auditores de controle externo e áreas de apoio.",
+   "areasTipicas": "Auditoria, controle, jurídico",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico de Controle Externo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Auditor de Controle Externo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "ministerio publico",
+    "mp ",
+    "mpu",
+    "mpf",
+    "mpe",
+    "mppe",
+    "mpsc",
+    "mpsp",
+    "mpmg",
+    "mprj"
+   ],
+   "resumo": "Ministério Público: promotores que defendem a sociedade e fiscalizam as leis. Concursos para analistas, técnicos/oficiais de promotoria e promotores.",
+   "areasTipicas": "Jurídico, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Ministerial",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Ministerial",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Oficial de Promotoria",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Promotor de Justiça",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "defensoria",
+    "dpe",
+    "dpu"
+   ],
+   "resumo": "Defensoria Pública: dá assistência jurídica gratuita à população. Concursos para defensores, analistas e oficiais.",
+   "areasTipicas": "Jurídico, atendimento",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente da Defensoria",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista da Defensoria",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Defensor Público",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "procuradoria",
+    "pge",
+    "pgm"
+   ],
+   "resumo": "Procuradoria: os advogados do estado ou município. Concursos para procuradores e servidores de apoio.",
+   "areasTipicas": "Jurídico",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente de Procuradoria",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista de Procuradoria",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Procurador",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia militar",
+    "pm "
+   ],
+   "resumo": "Polícia Militar: policiamento ostensivo nas ruas. Concursos para soldado e oficial, com teste físico e curso de formação.",
+   "areasTipicas": "Segurança pública",
+   "cargosPrevistos": [
+    {
+     "nome": "Soldado",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Oficial da Polícia Militar (Cadete)",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "bombeiro",
+    "cbm",
+    "bombeiros"
+   ],
+   "resumo": "Corpo de Bombeiros: combate a incêndios, salvamentos e prevenção. Concursos para soldado/oficial, com teste físico.",
+   "areasTipicas": "Segurança e salvamento",
+   "cargosPrevistos": [
+    {
+     "nome": "Soldado",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Oficial Bombeiro (Cadete)",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia civil",
+    "pc ",
+    "delegado"
+   ],
+   "resumo": "Polícia Civil: investigação de crimes. Concursos para delegado, investigador, escrivão, agente e perito.",
+   "areasTipicas": "Investigação, segurança pública",
+   "cargosPrevistos": [
+    {
+     "nome": "Investigador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Escrivão",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Delegado",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Agente de Polícia",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Papiloscopista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia cientifica",
+    "policia tecnico-cientifica",
+    "pericia",
+    "policia tecnico cientifica",
+    "cientifica",
+    "sptc",
+    "iml",
+    "instituto medico legal",
+    "instituto de criminalistica"
+   ],
+   "resumo": "Polícia Científica: perícia criminal e médico-legal. Concursos para peritos, fotógrafos técnico-periciais, auxiliares de necropsia e atendentes.",
+   "areasTipicas": "Perícia, laboratório",
+   "cargosPrevistos": [
+    {
+     "nome": "Perito Criminal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico Legista",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Auxiliar de Necropsia",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Fotógrafo Técnico-Pericial",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia penal",
+    "sistema prisional",
+    "secretaria de administracao penitenciaria",
+    "socioeducativo",
+    "fundacao casa",
+    "sejus",
+    "seap",
+    "sap ",
+    "seres",
+    "sejuc",
+    "funac"
+   ],
+   "resumo": "Sistema prisional/socioeducativo: custódia de presos ou adolescentes. Concursos para policial penal, agentes e técnicos.",
+   "areasTipicas": "Segurança, assistência",
+   "cargosPrevistos": [
+    {
+     "nome": "Policial Penal",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Agente Socioeducativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Assistente Social",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Psicólogo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "guarda civil",
+    "guarda municipal",
+    "gcm",
+    "guarda"
+   ],
+   "resumo": "Guarda Municipal: proteção de prédios, praças e serviços da cidade e apoio ao trânsito.",
+   "areasTipicas": "Segurança municipal",
+   "cargosPrevistos": [
+    {
+     "nome": "Guarda Civil Municipal",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia rodoviaria federal",
+    "prf"
+   ],
+   "resumo": "Polícia Rodoviária Federal: patrulha as rodovias federais.",
+   "areasTipicas": "Segurança pública federal",
+   "cargosPrevistos": [
+    {
+     "nome": "Policial Rodoviário Federal",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "policia federal",
+    "pf "
+   ],
+   "resumo": "Polícia Federal: investigação de crimes federais, fronteiras e passaportes.",
+   "areasTipicas": "Segurança pública federal",
+   "cargosPrevistos": [
+    {
+     "nome": "Agente de Polícia Federal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Escrivão de Polícia Federal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Delegado de Polícia Federal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Perito Criminal Federal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Papiloscopista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "detran"
+   ],
+   "resumo": "Detran: trânsito estadual (habilitação, veículos, fiscalização). Concursos para agentes de trânsito, analistas e técnicos.",
+   "areasTipicas": "Trânsito, atendimento",
+   "cargosPrevistos": [
+    {
+     "nome": "Agente de Trânsito",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Vistoriador",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Assistente Técnico de Trânsito",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista de Trânsito",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "receita federal",
+    "sefaz",
+    "secretaria da fazenda",
+    "secretaria de fazenda",
+    "iss ",
+    "fazenda",
+    "sefin",
+    "secretaria de financas",
+    "receita estadual"
+   ],
+   "resumo": "Fisco: arrecadação e fiscalização de tributos. Concursos para auditores fiscais, analistas tributários e áreas de apoio.",
+   "areasTipicas": "Fiscal, tributário",
+   "cargosPrevistos": [
+    {
+     "nome": "Auditor Fiscal",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Tributário",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Técnico Fazendário",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "banco do brasil",
+    "caixa economica",
+    "caixa ",
+    "banestes",
+    "banrisul",
+    "banco do nordeste",
+    "bnb",
+    "basa",
+    "banco da amazonia",
+    "brb",
+    "bndes",
+    "banpara",
+    "banese"
+   ],
+   "resumo": "Banco público: atendimento em agências e áreas internas. Os concursos de nível médio (escriturário/técnico bancário) têm muitas vagas pelo país.",
+   "areasTipicas": "Bancário",
+   "cargosPrevistos": [
+    {
+     "nome": "Escriturário / Técnico Bancário",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "banco central",
+    "bacen"
+   ],
+   "resumo": "Banco Central: regula e fiscaliza o sistema financeiro e cuida da política monetária.",
+   "areasTipicas": "Financeiro, regulação",
+   "cargosPrevistos": [
+    {
+     "nome": "Analista do Banco Central",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Técnico do Banco Central",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "inss",
+    "seguro social"
+   ],
+   "resumo": "INSS: concede aposentadorias, pensões e auxílios. Concursos para técnico e analista do seguro social.",
+   "areasTipicas": "Previdência, atendimento",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico do Seguro Social",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista do Seguro Social",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "previdencia",
+    "ipsm",
+    "iprem",
+    "araprev",
+    "bertprev",
+    "prudenprev",
+    "ipsemg",
+    "previ",
+    "ipajm",
+    "iprev",
+    "ipsm",
+    "sjc",
+    "iper",
+    "ipremo",
+    "instituto de previdencia",
+    "ipe ",
+    "igeprev",
+    "rioprevidencia",
+    "spprev"
+   ],
+   "resumo": "Instituto de previdência dos servidores: cuida das aposentadorias e pensões dos servidores públicos. Concursos para assistentes e analistas previdenciários.",
+   "areasTipicas": "Previdência, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Previdenciário",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Agente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Previdenciário",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Procurador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Contador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Controlador Interno",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "conselho regional",
+    "conselho federal",
+    "cra ",
+    "crm",
+    "cro ",
+    "coren",
+    "crea",
+    "cau ",
+    "crf",
+    "cremesp",
+    "cremerj",
+    "creci",
+    "crp ",
+    "crc",
+    "crefito",
+    "cress",
+    "crn",
+    "crbio",
+    "crmv",
+    "oab ",
+    "cref",
+    "conselho",
+    "cress",
+    "coren",
+    "crp",
+    "cremern",
+    "crc ",
+    "crt ",
+    "core ",
+    "crq",
+    "crefono",
+    "cofen",
+    "corecon",
+    "crq "
+   ],
+   "resumo": "Conselho profissional: registra e fiscaliza uma profissão (ex.: administradores, médicos, enfermeiros). Concursos para assistentes administrativos, fiscais e analistas.",
+   "areasTipicas": "Administrativo, fiscalização",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Fiscal do Conselho",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Advogado",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Contador",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista de TI",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Recepcionista",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "consorcio"
+   ],
+   "resumo": "Consórcio intermunicipal: várias cidades que se unem para prestar um serviço (saúde, saneamento, resíduos). Concursos para profissionais da área do consórcio.",
+   "areasTipicas": "Saúde, saneamento, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Auxiliar Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Motorista Socorrista",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Operador de Tratamento",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "saae",
+    "samae",
+    "semae",
+    "daae",
+    "dae ",
+    "sabesp",
+    "copasa",
+    "sanepar",
+    "cedae",
+    "compesa",
+    "embasa",
+    "saneamento",
+    "agua e esgoto",
+    "sanasa",
+    "casan",
+    "sabesp",
+    "caesb",
+    "cagece",
+    "embasa",
+    "deso",
+    "agespisa",
+    "corsan",
+    "daee"
+   ],
+   "resumo": "Empresa ou autarquia de água e esgoto. Concursos para operadores, técnicos, engenheiros, motoristas e administrativo.",
+   "areasTipicas": "Saneamento, operacional",
+   "cargosPrevistos": [
+    {
+     "nome": "Auxiliar Operacional",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Operador de Saneamento",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Leiturista",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Eletricista",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Engenheiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Químico",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "hospital",
+    "hc ",
+    "hcfmusp",
+    "hcrp",
+    "fhcgv",
+    "santa casa",
+    "fundacao de saude",
+    "semusa",
+    "secretaria de saude",
+    "secretaria estadual de saude",
+    "sesa",
+    "emserh",
+    "ghc",
+    "grupo hospitalar",
+    "hmmg",
+    "saude",
+    "hospital municipal"
+   ],
+   "resumo": "Rede pública de saúde/hospital. Concursos para médicos, enfermeiros, técnicos de enfermagem e outros profissionais de saúde e apoio.",
+   "areasTipicas": "Saúde",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico de Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Auxiliar Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Farmacêutico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Nutricionista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "secretaria de educacao",
+    "seduc",
+    "sme sp",
+    "educacao",
+    "sedf",
+    "see sp",
+    "see ",
+    "secretaria da educacao",
+    "secretaria estadual de educacao"
+   ],
+   "resumo": "Rede pública de ensino. Concursos para professores, coordenadores e apoio escolar.",
+   "areasTipicas": "Educação",
+   "cargosPrevistos": [
+    {
+     "nome": "Professor",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Agente de Apoio Escolar",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Secretário Escolar",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Coordenador Pedagógico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Educacional",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "transpetro",
+    "petrobras",
+    "eletrobras",
+    "correios",
+    "dataprev",
+    "serpro",
+    "conab",
+    "embrapa",
+    "infraero",
+    "trensurb",
+    "metro",
+    "cptm",
+    "cdhu",
+    "cetesb",
+    "sptrans",
+    "codeba",
+    "docas",
+    "mgs",
+    "inb",
+    "emdurb",
+    "setec",
+    "cpetr",
+    "prudenco",
+    "cetesb",
+    "ceagesp",
+    "companhia",
+    "empresa"
+   ],
+   "resumo": "Empresa pública ou de economia mista (contratação pela CLT). Concursos para áreas técnicas, operacionais e administrativas.",
+   "areasTipicas": "Técnico, operacional, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico de Operação",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Engenheiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "marinha",
+    "exercito",
+    "aeronautica",
+    "forcas armadas"
+   ],
+   "resumo": "Forças Armadas. Seleções para militares de carreira ou temporários, com curso de formação.",
+   "areasTipicas": "Militar"
+  },
+  {
+   "termos": [
+    "agencia nacional",
+    "anvisa",
+    "anatel",
+    "aneel",
+    "anac",
+    "antt",
+    "ans ",
+    "ancine",
+    "abdi",
+    "agencia"
+   ],
+   "resumo": "Agência federal/reguladora: regula e fiscaliza um setor da economia. Concursos para especialistas, analistas e técnicos.",
+   "areasTipicas": "Regulação, técnico",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico em Regulação",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Administrativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Especialista em Regulação",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "ibge"
+   ],
+   "resumo": "IBGE: pesquisas e censos. Seleções para agentes e supervisores de pesquisa (muitas temporárias).",
+   "areasTipicas": "Pesquisa, coleta de dados",
+   "cargosPrevistos": [
+    {
+     "nome": "Recenseador",
+     "nivel": "Fundamental"
+    },
+    {
+     "nome": "Agente de Pesquisas e Mapeamento",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Censitário",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "orquestra",
+    "teatro",
+    "fundacao cultural",
+    "cultura",
+    "secult",
+    "secretaria de cultura"
+   ],
+   "resumo": "Órgão de cultura. Seleções para músicos, técnicos de espetáculo e áreas administrativas.",
+   "areasTipicas": "Cultura, música",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Operador de Áudio",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Músico",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "secretaria da saude",
+    "secretaria de saude",
+    "secretaria estadual de saude",
+    "ses ",
+    "ses-",
+    "sesau",
+    "sesab",
+    "sesa ",
+    "sesa",
+    "emserh",
+    "funsau",
+    "fhemig",
+    "susam",
+    "sespa",
+    "sesacre",
+    "saude"
+   ],
+   "resumo": "Secretaria ou empresa pública de saúde: hospitais, UPAs, policlínicas e serviços de saúde. Os concursos costumam ter muitas vagas de enfermagem, médicos e outros profissionais de saúde, além de cargos administrativos.",
+   "areasTipicas": "Saúde, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico de Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico em Radiologia",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Farmacêutico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Fisioterapeuta",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Nutricionista",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Psicólogo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Assistente Social",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "meio ambiente",
+    "ima ",
+    "inea",
+    "inema",
+    "sema ",
+    "sema",
+    "femarh",
+    "cetesb",
+    "semma",
+    "ibama",
+    "icmbio",
+    "iema",
+    "fepam",
+    "naturatins",
+    "semad",
+    "semace",
+    "ipaam"
+   ],
+   "resumo": "Órgão ambiental: licenciamento, fiscalização, controle da poluição, florestas e recursos hídricos.",
+   "areasTipicas": "Meio ambiente, fiscalização",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico em Meio Ambiente",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Agente Ambiental",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Fiscal Ambiental",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista Ambiental",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Engenheiro Ambiental",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Biólogo",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "der ",
+    "der-",
+    "dnit",
+    "departamento de estradas",
+    "departamento de edificacoes"
+   ],
+   "resumo": "Departamento de estradas/infraestrutura: projeto, obras, manutenção e fiscalização de rodovias.",
+   "areasTipicas": "Engenharia, obras, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico em Estradas",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Técnico em Edificações",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Engenheiro Civil",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "metro",
+    "metrofor",
+    "cptm",
+    "trensurb",
+    "cbtu",
+    "vlt"
+   ],
+   "resumo": "Empresa de metrô/trens urbanos: operação de trens e estações, manutenção e áreas administrativas.",
+   "areasTipicas": "Operação, manutenção, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Operador de Trem",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Agente de Estação",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Manutenção",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Engenheiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "procon"
+   ],
+   "resumo": "Órgão de defesa do consumidor: atendimento de reclamações, fiscalização de empresas e orientação ao público.",
+   "areasTipicas": "Fiscalização, atendimento",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Agente de Fiscalização",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Analista",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Advogado",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "cdhu",
+    "cohab",
+    "codeba",
+    "companhia docas",
+    "sp parcerias",
+    "companhia",
+    "empresa"
+   ],
+   "resumo": "Empresa pública (economia mista ou estatal): contrata pelo regime CLT para áreas técnicas, operacionais e administrativas.",
+   "areasTipicas": "Administrativo, técnico, engenharia",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Analista Administrativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Engenheiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Advogado",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Contador",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "secretaria de estado",
+    "governo do estado",
+    "sead",
+    "saeb",
+    "seplag",
+    "eppgg",
+    "gestao governamental",
+    "sedf",
+    "seap",
+    "procon",
+    "idaf",
+    "ima ",
+    "ipajm",
+    "detran",
+    "seplan",
+    "seduh",
+    "sead ",
+    "seger",
+    "seplad",
+    "unificado"
+   ],
+   "resumo": "Governo do estado. Concursos para gestão pública, analistas e técnicos em várias secretarias.",
+   "areasTipicas": "Gestão pública, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Analista Administrativo",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Especialista em Gestão",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "emater",
+    "itesp",
+    "extensao rural",
+    "idr ",
+    "idr-",
+    "embrapa",
+    "epagri",
+    "iapar",
+    "agencia de defesa agropecuaria",
+    "adab",
+    "adagri",
+    "idaf"
+   ],
+   "resumo": "Assistência técnica e extensão rural: apoio a produtores do campo.",
+   "areasTipicas": "Agropecuária, extensão rural",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico Agropecuário",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Assistente Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Extensionista",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Pesquisador",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "cgu",
+    "controladoria"
+   ],
+   "resumo": "Controladoria: fiscaliza a aplicação do dinheiro público, combate a corrupção e faz auditorias. Concursos para auditores e técnicos.",
+   "areasTipicas": "Auditoria, controle",
+   "cargosPrevistos": [
+    {
+     "nome": "Técnico de Controle Interno",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Auditor de Controle Interno",
+     "nivel": "Superior"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "consorcio",
+    "cisamavi",
+    "cimpe",
+    "cemmil",
+    "cis "
+   ],
+   "resumo": "Consórcio intermunicipal: várias cidades que se unem para prestar um serviço (saúde, saneamento, resíduos). Concursos para profissionais da área do consórcio.",
+   "areasTipicas": "Saúde, saneamento, administrativo",
+   "cargosPrevistos": [
+    {
+     "nome": "Auxiliar Administrativo",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Técnico de Enfermagem",
+     "nivel": "Técnico"
+    },
+    {
+     "nome": "Motorista Socorrista",
+     "nivel": "Médio"
+    },
+    {
+     "nome": "Enfermeiro",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Médico",
+     "nivel": "Superior"
+    },
+    {
+     "nome": "Operador de Tratamento",
+     "nivel": "Médio"
+    }
+   ]
+  },
+  {
+   "termos": [
+    "fundacao"
+   ],
+   "resumo": "Fundação pública: entidade do governo com uma finalidade específica (saúde, cultura, educação, assistência). Concursos para profissionais da área da fundação e apoio administrativo.",
+   "areasTipicas": "Conforme a área da fundação"
+  }
+ ]
+}

@@ -1,0 +1,131 @@
+RADAR DE CONCURSOS - versão 1.8.2
+================================
+
+COMO ABRIR
+- Dê dois cliques em "RadarConcursos.exe" (fora desta pasta).
+- A pasta "complementos" precisa ficar SEMPRE ao lado do .exe.
+- Na primeira vez o Windows pode mostrar "O Windows protegeu o computador".
+  Clique em "Mais informações" e depois em "Executar assim mesmo".
+  Isso aparece porque o programa não tem assinatura digital paga.
+- A janela abre usando o Microsoft Edge (já vem no Windows) em modo aplicativo.
+  Se o Edge não for encontrado, tenta o Chrome; se nenhum existir, abre no navegador padrão.
+
+ATUALIZAR O APLICATIVO (VERSÕES NOVAS)
+- Quando um arquivo "RadarConcursos-X.Y.Z.zip" mais novo estiver na pasta Downloads
+  (ou ao lado da pasta do app), aparece o botão laranja "Update para a versão X".
+- É só clicar: o app troca os arquivos, MANTÉM tudo o que já foi pesquisado
+  (lista, detalhes, resultados da IA e configuração) e reabre sozinho.
+
+ATUALIZAÇÃO DA LISTA
+- Ao abrir, o programa mostra a última lista salva na hora. Só busca tudo de novo
+  sozinho se a última busca tiver mais de 1 hora (ou ao apertar "Atualizar").
+- Na primeira vez (sem lista salva), os concursos vão aparecendo aos poucos:
+  em poucos segundos aparece a lista do Qconcursos e, conforme cada site termina,
+  os outros entram na lista. O aviso verde no topo mostra o andamento.
+- Enquanto estiver aberto, atualiza sozinho a cada 30 minutos.
+- O botão "Atualizar" busca tudo de novo na hora.
+- A busca completa leva de 2 a 5 minutos (lê centenas de sites).
+- Ao apertar "Atualizar", os detalhes são relidos (só reaproveita o que foi lido
+  há menos de 90 minutos). Na atualização automática, reaproveita até 24 horas.
+
+DE ONDE VÊM OS CONCURSOS
+- Qconcursos (inscrições abertas + editais publicados, todo o Brasil)
+- JC Concursos (lista por estado, com agenda, banca, escolaridade e edital)
+- Estratégia Concursos (concursos abertos, prefeituras e carreiras jurídicas)
+- Sites oficiais lidos diretamente: Cebraspe, Instituto AOCP, Vunesp, FCC, Cesgranrio
+  e as bancas da plataforma "selecao.net.br"
+- Varredura de TODOS os sites de bancas da sua lista (dados\bancas.json): o app
+  procura em cada página blocos com "período de inscrição" e o nome do concurso.
+
+LEITURA DOS EDITAIS (ETAPAS E TIPO DE PROVA)
+- Depois que a lista aparece, o app procura e lê o PDF do edital de cada concurso,
+  em segundo plano (no máximo 4 ao mesmo tempo). O aviso verde mostra o andamento.
+- Cada edital é lido UMA vez e fica salvo em cache\editais.json.
+- Edital escaneado (PDF que é só imagem) é lido com o reconhecimento de texto (OCR) do próprio
+  Windows. Se o Windows não tiver o OCR de Português: Configurações > Hora e idioma > Idioma >
+  Português (Brasil) > Opções > Reconhecimento óptico de caracteres > Baixar.
+- Do edital também saem a escolaridade, a taxa de inscrição e os cargos, quando as
+  fontes não informam (marca verde "lido no edital" na ficha).
+- A ficha do concurso mostra a tabela "Etapas do concurso" e o tipo de prova vem do
+  edital, com o trecho que comprova (ex.: "todas as etapas... telepresencial").
+- Filtro "Tipo de prova": Presencial, Online, Híbrida (parte online e parte
+  presencial) e Sem prova.
+- Se a leitura automática ficar incompleta, o botão "Ler as etapas do edital com IA"
+  usa a IA configurada (sempre pergunta antes; o resultado fica salvo).
+
+ABRANGÊNCIA E CIDADES
+- Cada concurso tem uma etiqueta de abrangência: Municipal (prefeitura, câmara...),
+  Estadual (órgão do estado, vagas em várias cidades), Regional (consórcios, tribunais
+  regionais) ou Nacional (órgão federal / vários estados). "Federal · DF" = órgão federal
+  com vagas só naquele estado.
+- O app lê no edital as cidades com vagas e as cidades de prova (aparecem na ficha).
+- Filtro de Município: mostra os concursos com VAGA naquela cidade (pelas fontes e pelo edital).
+  Marque "Incluir também os que só têm a PROVA nesta cidade" para ver também os que só aplicam prova ali.
+  Com "Incluir estaduais e nacionais com vagas no estado" marcado, também mostra os
+  concursos do estado/país que podem ter vaga ali (confira a cidade no edital).
+
+CONFERÊNCIA NO SITE DA BANCA (selo em cada concurso)
+- Dado oficial da banca: a informação foi lida no próprio site da banca.
+- Confirmado na banca: o site da banca e os sites de notícia trazem as mesmas datas.
+- Datas divergentes: as datas não batem (ex.: prorrogação). Vale a data da banca.
+- Encontrado no site da banca: o concurso aparece lá, mas o site não mostra datas.
+- Não conferido: o site da banca não respondeu ou não citava o concurso.
+- O filtro "Só os conferidos no site da banca" mostra apenas os conferidos.
+
+IA (OPCIONAL) PARA COMPLETAR O QUE FALTA
+- Botão "Configurar IA": escolha Ollama (grátis, no seu PC; precisa estar aberto)
+  ou DeepSeek (precisa de chave). A chave fica salva só em dados\ia.json.
+- A IA nunca é usada sozinha: o app mostra o que falta e pergunta antes.
+- Ela pesquisa na internet, lê as páginas e cada dado só é aceito se o trecho
+  de onde saiu existir de verdade na página. Dados inventados são descartados.
+- O que foi preenchido aparece com a marca "via IA" (clique para ver a página).
+- Cada pesquisa fica salva (mesmo quando não acha nada): a IA não pesquisa de novo
+  o mesmo concurso e não gasta créditos à toa. Para refazer, use o botão
+  "Pesquisar de novo (gasta créditos)" na ficha do concurso.
+
+"DO QUE SE TRATA" (FICHA DO CONCURSO)
+- No topo da ficha: o que é o órgão, um resumo rápido (escolaridade, vagas, salário, onde)
+  e a lista de cargos. Clique em um cargo para ver O QUE FAZ e O QUE EXIGEM.
+- Marca verde "do edital": lido no edital. Marca azul "das fontes": lido na página do concurso
+  nos sites de concursos. Marca cinza "descrição geral": explicação de como o
+  cargo costuma ser no serviço público (confirme no edital).
+
+CONCURSOS AINDA SEM DATA (BANCA CONTRATADA E CONFIRMADOS)
+- Em "Situação", os botões "Banca contratada" e "Confirmados" mostram concursos que
+  ainda não têm edital nem datas de inscrição (vêm do JC Concursos e da Central de Concursos).
+- Banca definida e contratada: o edital deve sair em breve.
+- Confirmados: confirmados/autorizados, ainda sem banca contratada.
+- Em "Todas" eles ficam no fim da lista (primeiro os de banca contratada).
+- Mesmo sem edital, cada um mostra CARGOS para você avaliar se combina com você:
+  etiqueta azul "anunciado" = citado na notícia; laranja "último concurso" = cargo do
+  concurso anterior do mesmo órgão (previsão); cinza "previsão" = cargo que esse tipo de
+  órgão costuma oferecer. Quando o edital sair, tudo vira o que está no edital.
+- "Como foi o último concurso" mostra ano, vagas, banca e as matérias da última prova,
+  para começar a estudar antes do edital.
+
+REGRAS DA LISTA
+- As informações de um mesmo concurso vindas de sites diferentes são juntadas
+  automaticamente; o que falta em um site é completado pelo outro.
+- Concursos com edital aparecem só se a inscrição ainda não encerrou. Os ainda sem edital
+  aparecem como "Banca contratada" ou "Confirmados".
+- Vestibulares, residências médicas, exames (OAB, CFC) e seleções de ALUNOS (PROEJA, cursos
+  técnicos, sorteio de vagas em cursos) são retirados da lista.
+
+OBSERVAÇÕES
+- Escolaridade e tipo de prova, quando a fonte não informa, são estimados pelos
+  cargos e pelo texto do edital (o detalhe avisa quando for estimado).
+- Confira sempre o edital oficial antes de se inscrever.
+- Se algum site mudar o formato das páginas, ele aparece como "sem resposta"
+  no rodapé e os outros continuam funcionando.
+
+CÓDIGO-FONTE (PARA EDITAR O APLICATIVO)
+- A pasta complementos\codigo-fonte tem o código completo do aplicativo e as instruções
+  (LEIA-ME-DESENVOLVEDOR.md) para compilar e gerar novas versões. Pode ser enviada a
+  qualquer pessoa ou IA para fazer alterações.
+
+ARQUIVOS DA PASTA "complementos"
+- web\        telas do aplicativo
+- dados\      lista de bancas (do seu documento), municípios do IBGE e sites gerais
+- cache\      última lista salva, editais lidos e registro de erros (pode apagar; é recriado)
+- navegador\  perfil da janela do aplicativo (pode apagar; é recriado)
+- codigo-fonte\  código completo do aplicativo e ferramentas para compilar

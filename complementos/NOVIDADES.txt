@@ -1,0 +1,233 @@
+Versão 1.8.2 (visual)
+- Topo do app mais compacto: o nome "Radar de Concursos" não quebra mais em duas linhas quando aparece o
+  botão de update, e a data da última atualização ficou mais curta (28/11 às 10:55).
+- Botões brancos: o problema da 1.8.0 (botões das janelas sem cor, inclusive o "Atualizar agora" da janela de
+  update) já foi corrigido na 1.8.1. Esta janela de update só aparecia branca porque era a versão antiga rodando.
+
+Versão 1.8.1 (correção)
+- Os botões roxos das janelas da IA ("Sim, pesquisar", "Salvar") apareciam todos brancos, sem texto.
+  Era um estilo da janela "Compartilhar" (1.8.0) que vazou para as outras janelas. Corrigido.
+
+Versão 1.8.0 (compartilhar concurso)
+- Novo botão "Compartilhar" na ficha de cada concurso (ao lado do X). Ele gera:
+  - PDF, Imagem ou Word com TUDO o que aparece na ficha: situação e prazos, banca, vagas, salário,
+    escolaridade, taxa, datas, etapas, "Do que se trata", todos os cargos com o que faz e o que exige,
+    último concurso e matérias da prova (para os sem edital), fontes e links;
+  - os arquivos vão para Downloads > "Radar de Concursos - compartilhados", e a pasta abre com o arquivo
+    selecionado, pronto para arrastar no WhatsApp/e-mail. O botão "Enviar…" usa o compartilhamento do Windows;
+  - um texto resumido (editável), com botões "Copiar texto", "Abrir no WhatsApp" e "E-mail".
+- Cargos mais limpos (aparecem melhor no app e no que você compartilha):
+  títulos de tabela não viram mais cargo ("Ensino Superior", "Banestes – Nível Médio e Técnico"),
+  títulos de notícia não aparecem mais como exigência ("Concurso X: cargos e vagas..."), e o mesmo cargo
+  escrito de dois jeitos ("- GESTÃO CONTÁBIL" e "– Gestão Contábil") vira um só, juntando vagas e salário.
+
+Versão 1.7.0 (filtro por Região e pesquisa como no Google)
+- Novo campo "Região", entre Estado e Município, com as regiões oficiais do IBGE de TODOS os estados:
+  - Regiões (menores): Grande São Paulo, Baixada Santista, Região de Campinas, Região de Jundiaí,
+    Vale do Paraíba, Litoral Norte, Grande Rio, Região dos Lagos, Grande BH, Vale do Aço... (510 no Brasil);
+  - Macrorregiões (maiores): ex. Macrorregião de Campinas = Campinas, Jundiaí, Piracicaba, Limeira... (131).
+  O número ao lado de cada região é quantos concursos têm vaga em alguma cidade dela. Com uma região
+  escolhida, o campo Município mostra só as cidades da região, e o cartão diz em quais cidades há vaga.
+- A pesquisa funciona como a do Google (botão "?" ao lado do campo explica):
+  técnico enfermagem = as duas palavras · professor OU pedagogo (ou OR, |) · -estágio exclui ·
+  "nível superior" frase exata · (ti OU sistemas) parênteses · prof* começo da palavra ·
+  banca:fcc  cargo:  orgao:  cidade:  area:  uf:  nivel: para procurar só naquele campo.
+- A pesquisa agora compara palavras (não pedaços): "pm" não acha mais "empresa", e "ti" não acha "titular".
+- Siglas são entendidas: "tribunal regional" acha TRT, "policia militar" acha PM, "defensoria" acha DPE etc.
+
+Versão 1.6.0 (filtro de Área de atuação corrigido)
+- As áreas foram refeitas do zero. Antes o app procurava pedaços de palavra no título e no texto da notícia:
+  "solDADOS" virava "dados" (TI), por isso Bombeiros e PM apareciam em Tecnologia. E os cargos lidos no
+  edital não entravam na conta, por isso o Banestes ("Analista em TI") não aparecia em TI.
+- Agora a área vem do ÓRGÃO (Polícia, Banco, Câmara, Tribunal, Hospital...) e de TODOS OS CARGOS (do edital,
+  das fontes e da previsão), comparando palavras inteiras. O texto da notícia/descrição não conta mais.
+- Na sua lista: Tecnologia (TI) passou de 5 (2 errados) para 54 concursos com cargo de TI; "Outras áreas"
+  caiu de 114 para 5. Saúde, Educação, Engenharia, Assistência Social, Meio Ambiente etc. também ficaram completas.
+- Com uma área selecionada, o cartão mostra primeiro os cargos daquela área (ex.: "2 de 11 cargos na área:
+  Analista em TI – Desenvolvimento de Sistemas · Analista em TI – Suporte e Infraestrutura").
+- PM e Bombeiros ficam em Segurança Pública (não em Militar). "Soldador" não conta mais como soldado e
+  "Escrivão Judiciário" não conta como polícia.
+- Matérias de prova ("Noções de Informática", "Língua Portuguesa") não aparecem mais como se fossem cargos.
+
+Versão 1.5.9 (concursos sem edital repetidos)
+- INSS aparecia duas vezes ("INSS" e "INSS – Técnico do Seguro Social"): um vinha do JC Concursos e o outro
+  da Central de Concursos, que escreve o nome do órgão por extenso. Agora o app junta quando o nome do órgão
+  antes do " – " é o mesmo. Como a notícia cita Técnico E Analista, fica "INSS" com os dois cargos.
+  Itens do mesmo órgão com cargos diferentes ("X – Técnico" e "X – Analista") continuam separados.
+- Crefito 12 aparecia 5 vezes (uma por estado: AM, AP, PA, RR, TO). Agora é um item só, com os 5 estados.
+  Vale para qualquer concurso que tenha o mesmo link de notícia em vários estados.
+- Concurso de 2 a 9 estados (conselho regional, TRF/TRT de uma região) passa a ser "Regional", e não
+  "Nacional". Nacional = órgão federal ou 10 estados ou mais.
+- A lista de fontes de um concurso não repete mais o mesmo link várias vezes.
+
+Versão 1.5.8 (previsão de cargos para concursos sem edital)
+- "Banca contratada", "Confirmado", "Autorizado" e "Edital iminente" agora sempre mostram cargos, com o que
+  cada um faz e o que exige, para você avaliar se combina com você antes do edital sair:
+  1) cargos ANUNCIADOS nas notícias (ex.: Araprev SP: Auxiliar Administrativo e Controlador Interno);
+  2) se a notícia não diz, PREVISÃO pelo ÚLTIMO CONCURSO do mesmo órgão (ex.: TJ AM: os analistas e
+     assistentes do concurso de 2019; CRA RJ: apoio administrativo e administrador);
+  3) se não há nada do concurso anterior, PREVISÃO pelos cargos que esse tipo de órgão costuma oferecer,
+     filtrada pela escolaridade e pela manchete (ex.: "PM TO oficiais" -> Oficial/Cadete).
+  Cada cargo tem uma etiqueta: "anunciado", "último concurso" ou "previsão". Quando o edital sair, tudo é
+  trocado automaticamente pelos cargos oficiais do edital.
+- Nova parte "Como foi o último concurso": ano, vagas, banca e as MATÉRIAS da última prova
+  (ex.: Língua portuguesa – 10 questões), para você já começar a estudar.
+- A banca contratada agora aparece pelo nome (ex.: Nosso Rumo, Vunesp, FCC) em vez de "veja a notícia",
+  e a cidade dos concursos municipais sem edital é preenchida (ajuda no filtro de Município).
+- Mais 30 descrições de cargo e novos tipos de órgão (secretarias de saúde, meio ambiente, DER, metrô,
+  Procon, empresas públicas) e mais siglas de conselhos (CAU, CREA, CRF, CREF, CRP, Coren, Core...).
+- As notícias são lidas uma vez e guardadas em cache/noticias.json (não gasta internet de novo).
+
+Versão 1.5.7 (correção de concursos repetidos)
+- O mesmo concurso vindo de sites diferentes com nomes escritos de outro jeito agora é juntado:
+  "DPE SP 2026 – Defensor Público" + "Defensoria Pública SP Defensor", "Bombeiros PE" + "Corpo de Bombeiros PE",
+  "PM PE" + "PMPE – Polícia Militar de Pernambuco", "TJ AP/SC – Juiz Substituto" + "Magistratura AP/SC",
+  "ALEPA" + "Assembleia Legislativa do Pará", "GCM São Gonçalo" + "Guarda Municipal São Gonçalo",
+  "Setec Campinas" + "PGM SETEC Campinas", "FJPO Campinas", "Cremerj", "TRF-3" e outros (13 na sua lista).
+- Regra: mesmo fim das inscrições, mesmo estado, mesma banca e o nome de um contido no outro (com siglas como
+  DPE, TJ, PM, GCM, ALEPA expandidas). Editais diferentes do mesmo órgão continuam separados.
+- Concurso "confirmado" (sem data) some quando o edital dele já está na lista com datas.
+
+Versão 1.5.6 (filtro de município pelo local da VAGA)
+- O filtro de Município agora considera o LOCAL DA VAGA. Concursos em que a cidade é só o local de PROVA
+  (ex.: Sefaz SP, Defensoria SP com "Prova em São Paulo") não aparecem mais como se tivessem vaga na cidade.
+- Nova opção "Incluir também os que só têm a PROVA nesta cidade" (desmarcada por padrão). Marcando, eles
+  aparecem com a etiqueta laranja "Só a prova em <cidade>".
+- "Incluir estaduais e nacionais com vagas no estado" continua igual (etiqueta "Vagas no estado – confira a cidade").
+
+Versão 1.5.5 (mais cargos detalhados + editais escaneados)
+- EDITAIS ESCANEADOS (PDF que é só imagem): agora são lidos com o reconhecimento de texto (OCR) que já vem no
+  Windows, de graça e sem internet. Antes apareciam como "não tem texto legível" (ex.: Consórcio Cemmil, USP).
+  Os editais escaneados que já estavam salvos são relidos uma vez. (Leva alguns segundos por edital.)
+- Cargos lidos em matérias escritas em texto corrido, ex.: "funções de coveiro (1 vaga), jardineiro (2),
+  motorista (5), operador de máquinas (3) e serviços gerais (10)" — com a escolaridade e o salário da frase.
+  O Consórcio Cemmil passa de "Motorista, Operador, Engenheiro" para os 7 cargos com vagas e exigências.
+- Estratégia Concursos: o app agora abre a página de cada concurso e lê as tabelas "Cargo | Vagas | Salário"
+  (com o nível de escolaridade). Isso cobre muitos concursos que antes ficavam sem cargos detalhados.
+- Removidos "cargos" que eram lixo da página (ex.: "Inscrições abertas", "clique aqui", datas, valores).
+- Mais 40 descrições de cargo (Operador, Auditor, Monitor, Psicopedagogo, Ouvidor, Secretário de Escola,
+  Mestre de Obras, Turismólogo, Maqueiro...). Nomes no feminino ("Médica") e por formação
+  ("Especialidade Contabilidade") agora encontram a descrição certa.
+- Quando nenhuma fonte descreve um cargo, a ficha diz isso claramente (em vez de um espaço vazio).
+
+Versão 1.5.4 (cargos com a área/especialidade)
+- Os cargos agora aparecem com a ESPECIALIDADE, lida nas páginas dos sites de concursos (matéria do JC Concursos
+  e descrição do Qconcursos). Ex.: USP 2026 passa de "Médico, Técnico, Especialista" para 9 cargos como
+  "Técnico de Laboratório – Biologia marinha", "Especialista em Laboratório – Aceleradores de partículas",
+  "Médico – Patologia", "Médico Veterinário – Animais de experimentação", com vagas e salário de cada um.
+- As atribuições publicadas na matéria aparecem com a marca azul "das fontes".
+- Cargos genéricos ("Técnico", "Médico") somem quando existe o nome completo com a especialidade.
+- A "descrição geral" agora inclui a área/especialidade quando ela é conhecida. Quando a especialidade não
+  foi informada por nenhuma fonte, o app avisa para conferir no edital (em vez de um texto vago).
+- Novas descrições: Especialista em Laboratório, Técnico de Laboratório, Locutor/Operador, Assistente em
+  Administração, Técnico em Assuntos Educacionais e outras.
+- Na próxima atualização da lista, as páginas de detalhes dos concursos são relidas uma vez para pegar essas informações.
+
+Versão 1.5.3 (correção da pesquisa com IA e itens que não são concurso)
+- O "Colégio Pedro II" da lista NÃO era concurso: o edital (PROEJA 2027) é uma seleção de ALUNOS por sorteio
+  para cursos. Por isso nenhuma fonte (nem a IA) encontrava cargos. O app agora lê o edital e tira da lista
+  seleções de alunos (PROEJA, cursos técnicos integrados, sorteio de vagas em cursos), como já fazia com vestibulares.
+- A IA agora lê PRIMEIRO o edital já salvo no computador (a fonte oficial) e só depois as páginas da internet.
+  Assim a primeira pesquisa encontra muito mais, sem precisar "pesquisar de novo".
+- A IA também confirma se é um concurso (contratação) ou uma seleção de alunos; se for de alunos, o item sai da lista.
+- Corrigido: a IA tinha colocado como início das inscrições a mesma data do fim (09/11), o que fazia o item
+  aparecer como "Abre em 12 dias". Datas de início que não batem com o fim são descartadas.
+- Os editais salvos são reanalisados uma vez (sem baixar de novo).
+
+Versão 1.5.2 (resumo "Do que se trata" em todos os concursos)
+- Nova seção "Do que se trata" no topo da ficha de TODOS os concursos:
+  · Sobre o órgão: o que é a instituição e que tipo de vaga ela costuma abrir.
+  · Resumo rápido: escolaridade, número de cargos, vagas, salário e onde é.
+  · Cada cargo (clique para abrir): O QUE FAZ, O QUE EXIGEM, vagas, salário e carga horária.
+- As atribuições e exigências vêm do EDITAL (marca verde "do edital"). Quando o edital não traz ou ainda não
+  foi lido, aparece a "descrição geral" do cargo no serviço público (marca cinza), para você sempre saber do que se trata.
+- Nos cartões da lista aparece a linha "Cargos: ..." (ou o que esse tipo de órgão costuma abrir).
+- A busca também encontra pelo nome dos cargos.
+- A IA (opcional, sempre pergunta antes) agora também pode procurar os cargos quando nenhuma fonte informa.
+- Os editais já lidos são reanalisados na hora para tirar as atribuições de cada cargo (sem baixar de novo).
+- Concursos sem data: a banca da Central de Concursos agora é lida corretamente (ex.: CAIXA – Cesgranrio).
+- Descrições editáveis: complementos\dados\cargos.json (114 cargos) e orgaos.json (tipos de órgão).
+
+Versão 1.5.1 (código-fonte completo incluído)
+- O pacote agora traz o CÓDIGO-FONTE COMPLETO do aplicativo em complementos\codigo-fonte:
+  todos os arquivos .go, go.mod, amostras de teste, ícone e as ferramentas para compilar e gerar
+  as atualizações. Veja complementos\codigo-fonte\LEIA-ME-DESENVOLVEDOR.md.
+- Para gerar uma versão nova: aumente complementos\versao.txt e dê dois cliques em
+  complementos\codigo-fonte\gerar-atualizacao.bat (precisa do Go instalado).
+- Todas as próximas atualizações trazem o código-fonte junto.
+- A versão do app agora vem só do arquivo versao.txt.
+- Concursos sem data: a banca informada pela Central de Concursos agora aparece (ex.: CAIXA –
+  Técnico Bancário: Cesgranrio). Concurso com banca definida passa para "Banca definida e contratada".
+
+Versão 1.5.0 (concursos com banca contratada e confirmados, ainda sem data)
+- Novos botões em "Situação": "Banca contratada" e "Confirmados".
+  · Banca definida e contratada: a banca já foi escolhida/contratada, o edital deve sair em breve.
+  · Confirmados: o concurso foi confirmado, autorizado ou tem edital "em breve", mas ainda sem banca contratada.
+  Nenhum deles tem data de inscrição ainda: o cartão avisa "Ainda sem edital e sem datas".
+- Em "Todas", eles aparecem DEPOIS dos concursos com data. Entre eles, primeiro os de banca contratada, depois os confirmados.
+- Fontes: JC Concursos (listas de previstos e autorizados de todos os estados, só com notícias dos últimos meses) e Central de Concursos (ex.: Banco do Brasil – Escriturário, CAIXA – Técnico Bancário, TRF 3ª Região).
+- A ficha mostra a fase, o que ela significa e o link da notícia que confirmou.
+- Quando o edital sair, o concurso passa sozinho para "Em breve"/"Abertas" na atualização.
+- Corrigido: escolher só o Município (com Estado em "Todos") mostrava concursos estaduais de outros estados. Agora "São Paulo" considera apenas SP.
+
+Versão 1.4.3
+- O aviso "Completar com IA" só aparece depois que os editais terminarem de ser lidos (o edital já preenche de graça escolaridade, taxa e cargos; assim a IA é sugerida só para o que realmente continua faltando).
+- O aviso agora mostra quantos concursos já foram pesquisados pela IA (esses continuam salvos e não são pesquisados de novo).
+- Pesquisas feitas pela IA continuam valendo mesmo quando o app descobre depois o estado do concurso (antes, um concurso que mudava de "sem estado" para "SC" podia parecer não pesquisado).
+
+Versão 1.4.2 (correção do filtro de município)
+- Corrigido: concursos de outras cidades apareciam ao filtrar "São Paulo" porque o edital cita "Estado de São Paulo", "Tribunal de Contas do Estado de São Paulo" ou livros da bibliografia ("São Paulo: Editora Cortez"). Isso não conta mais como cidade.
+- Cidades com nome igual ao do estado (São Paulo, Rio de Janeiro) só contam quando o edital deixa claro que é a cidade ("São Paulo/SP", "município de São Paulo", "capital").
+- Concurso municipal (prefeitura, câmara...) só tem vagas no próprio município: outras cidades citadas no edital não entram mais como "cidade com vaga".
+- Palavras que também são nomes de cidade ("Registro", "Vigia", "Modelo") não são mais confundidas com cidades.
+- Nomes de cargos lidos no edital mais limpos (sem pedaços de frase) e taxa de inscrição sem confundir com salário por hora.
+- Os editais já lidos são reanalisados na hora, sem baixar de novo.
+
+Versão 1.4.1
+- Escolaridade, taxa de inscrição e cargos agora são lidos direto do EDITAL, de graça e sem IA. Na ficha aparece a marca verde "lido no edital" (passe o mouse para ver o trecho; clique para abrir o edital).
+- A IA só é necessária quando o edital não traz essas informações.
+- Concursos repetidos com nomes diferentes são juntados (ex.: "IPSM SJC (SP)" e "IPSM São José dos Campos (SP) 2026"). O app reconhece siglas de cidades (SJC, BH, POA, RP, SBC...) e junta quando é a mesma sigla, mesma banca e mesmas datas.
+- Repetições dentro do mesmo site também são juntadas (ex.: "Banestes 2026" e "BANESTES").
+- Editais diferentes do mesmo órgão continuam separados (ex.: "Processo Seletivo 004/2026" e "005/2026", "Concurso Público" e "Processo Seletivo").
+- Correção: dois concursos de cidades diferentes da mesma banca não são mais confundidos (ex.: "Câmara de Descanso" e "Câmara de Jaborá").
+- Os editais já lidos são relidos uma vez em segundo plano para pegar esses dados.
+
+Versão 1.4.0 (abrangência e cidades do edital)
+- Cada concurso agora mostra a ABRANGÊNCIA: Municipal, Estadual, Regional ou Nacional (ex.: "Estadual · SP" para Sefaz SP e TJ SP; "Federal · DF" para órgão federal com vagas só no DF).
+- Novo filtro "Abrangência".
+- Ao escolher um município, o app também mostra (opção marcada por padrão) os concursos estaduais e nacionais com vagas naquele estado, com a etiqueta "Vagas no estado – confira a cidade". Dá para desmarcar.
+- O app lê no edital as CIDADES COM VAGAS (lotação, comarcas, polos) e as CIDADES DE PROVA. Elas aparecem na ficha e entram no filtro de Município, que fica bem mais completo.
+- Cartões mostram "Vagas em <cidade> (edital)" ou "Prova em <cidade>" quando o filtro de município acha a cidade no edital.
+- Concursos sem estado informado agora têm o estado/cidade tirados do nome (ex.: "Guarda de Salvador", "Câmara de Descanso").
+- Editais já lidos são relidos uma vez para pegar as cidades; o texto do edital fica guardado para não baixar de novo.
+- Exame do CFC/OAB e programas de pós-graduação (PPG...) saem da lista.
+
+Versão 1.3.1 (correções)
+- Títulos corrigidos: o leitor dos sites das bancas não usa mais etiquetas da página ("Quantidade de Vagas", "( 183 IMEDIATAS )", "Concursos") nem frases de notícia como título. O título agora é sempre "Órgão – Tipo Nº", ex.: "Prefeitura Municipal de Matão – Concurso Público 02/2026".
+- Itens sem um nome de órgão confiável não entram na lista.
+- Concursos das abas "Suspensos e cancelados" não aparecem mais.
+- Seleções que não são concurso público saem da lista (admissão escolar, vestibular seriado, cursos de qualificação, jovem aprendiz, habilitação).
+- O mesmo concurso repetido no site da banca agora aparece uma vez só.
+- Se um site não responder, o app usa a última lista boa dele (avisa no rodapé).
+- Qconcursos: leitura mais devagar para não ser bloqueado.
+- Depois do update, a lista é refeita automaticamente.
+
+Versão 1.3.0
+- O app agora lê os EDITAIS (PDF) de cada concurso, em segundo plano, sem travar a lista.
+- Nova tabela "Etapas do concurso" na ficha: cada etapa (prova objetiva, discursiva, títulos, entrevista, TAF...), se é online, presencial ou envio de documentos, caráter e pontuação.
+- O tipo de prova passa a vir do edital (com o trecho que comprova). Novo filtro "Híbrida" (parte online, parte presencial).
+- Cada edital é lido uma única vez e fica salvo.
+- Se a leitura automática ficar incompleta, dá para pedir para a IA ler o edital (só aceita etapas comprovadas por trechos do edital).
+
+Versão 1.2.1
+- A IA não gasta créditos pesquisando de novo o que já pesquisou: todo resultado fica salvo (inclusive quando ela não encontra nada).
+- "Completar com IA" pula automaticamente os concursos já pesquisados.
+- O resultado salvo continua valendo mesmo quando o concurso aparece em fontes novas.
+- Se quiser pesquisar de novo um concurso, há o botão "Pesquisar de novo (gasta créditos)" na ficha dele.
+
+Versão 1.2.0
+- Sites que bloqueiam programas (Qconcursos, JC Concursos, AOCP) agora são lidos pelo curl do Windows ou pelo Edge invisível.
+- Atualização automática pelo botão "Update para a versão X".
+- Tudo o que já foi pesquisado fica salvo e é mantido nas atualizações.
+- Configurar IA: a lista de modelos da DeepSeek vem da sua conta.
+- A janela abre maximizada.

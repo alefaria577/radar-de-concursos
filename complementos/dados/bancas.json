@@ -1,0 +1,3194 @@
+{
+ "bancas": [
+  {
+   "nome": "ABCP",
+   "site": "https://abconcursospublicos.org/",
+   "obs": ""
+  },
+  {
+   "nome": "ACAFE",
+   "site": "https://www.acafe.org.br",
+   "obs": ""
+  },
+  {
+   "nome": "ACEP",
+   "site": "https://www.acep.work/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Acesse Concursos",
+   "site": "https://www.acesseconcursossc.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "ACTIO ASSESSORIA",
+   "site": "https://portal.actio.srv.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "ADM&TEC",
+   "site": "https://concursos.admtec.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "ADVISE",
+   "site": "https://advise.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Aeronáutica",
+   "site": "https://www.fab.mil.br/admissao/",
+   "obs": ""
+  },
+  {
+   "nome": "AEVSF/FACAPE",
+   "site": "http://www.facape.br",
+   "obs": ""
+  },
+  {
+   "nome": "AGU",
+   "site": "https://www.gov.br/agu/pt-br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "AJURI",
+   "site": "https://ajuri.org.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "ALPHA",
+   "site": "https://portal.alphaselecoes.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Alternative Concursos",
+   "site": "https://portal.alternativeconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "AMAUC",
+   "site": "https://amauc.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "AMAZUL",
+   "site": "https://amazul.marinha.mil.br/quem-somos/concursos-publicos-e-processos-seletivos-simplificados",
+   "obs": ""
+  },
+  {
+   "nome": "AMEOSC",
+   "site": "https://ameosc.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "AMIGA PÚBLICA",
+   "site": "http://www.amigapublica.com.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "AOCP",
+   "site": "https://www.aocp.com.br/#concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Ápice Consultoria",
+   "site": "https://apiceconsultoria.com/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Aprender - SC",
+   "site": "https://www.aprendersc.com.br/site/",
+   "obs": ""
+  },
+  {
+   "nome": "AresPCJ - SP",
+   "site": "https://www.arespcj.com.br/conteudo/concurso-publico",
+   "obs": ""
+  },
+  {
+   "nome": "Aroeira",
+   "site": "https://aroeira.org.br/projetos/concursos-processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "Asconprev",
+   "site": "https://portal.selecoes.asconprevconcursos.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "AUCTOR Consultoria",
+   "site": "https://www.auctorconsultoria.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Avança SP",
+   "site": "https://www.avancasp.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "BANPARÁ",
+   "site": "https://www.banpara.b.br/banpara/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Bios Concursos",
+   "site": "https://www.biosconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CAIP-IMES",
+   "site": "https://www.caipimes.com.br/index.html",
+   "obs": ""
+  },
+  {
+   "nome": "Câmara de Mongaguá - SP",
+   "site": "https://www.camaramongagua.sp.gov.br/Download/Listar/1266",
+   "obs": ""
+  },
+  {
+   "nome": "Câmara de Ponte Nova - MG",
+   "site": "https://www.pontenova.mg.leg.br/transparencia/copy_of_concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "CCV-UFC",
+   "site": "https://ccv.ufc.br/concursos/em-andamento/",
+   "obs": ""
+  },
+  {
+   "nome": "CCV-UFS",
+   "site": "https://ccv.ufs.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEFET-AL",
+   "site": "https://concurso.ifal.edu.br/",
+   "obs": "(atual IFAL)"
+  },
+  {
+   "nome": "CEFET-BA",
+   "site": "https://www.fundacaocefetbahia.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEFET-MG",
+   "site": "https://www.concursopublico.cefetmg.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Centec",
+   "site": "https://www.centec.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEPERJ",
+   "site": "https://ceperj.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEPS-UFPA",
+   "site": "https://www.ceps.ufpa.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEPUERJ",
+   "site": "https://www.cepuerj.uerj.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CESGRANRIO",
+   "site": "https://www.cesgranrio.org.br/avaliacao#concursos",
+   "obs": ""
+  },
+  {
+   "nome": "CESPE / CEBRASPE",
+   "site": "https://www.cebraspe.org.br/concursos/",
+   "obs": "(portal do Cebraspe)"
+  },
+  {
+   "nome": "CETAP",
+   "site": "https://www.cetapnet.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "CETREDE",
+   "site": "https://cetrede.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CEV-URCA",
+   "site": "https://www.urca.br/cev/concursos-e-selecoes/",
+   "obs": ""
+  },
+  {
+   "nome": "CFC",
+   "site": "https://cfc.org.br/exame-de-suficiencia/",
+   "obs": ""
+  },
+  {
+   "nome": "CIAAR",
+   "site": "https://ciaar.fgrconcursos.org.br/site/processo_seletivo.aspx",
+   "obs": ""
+  },
+  {
+   "nome": "CIEE",
+   "site": "https://ciee.org.br/quero-uma-vaga/processos-seletivos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "CIESP",
+   "site": "https://www.ciesp.mg.gov.br/processos-seletivos/tipo/concurso-publico/1",
+   "obs": ""
+  },
+  {
+   "nome": "CIM - AMUREL",
+   "site": "https://cimamurel.sc.gov.br/concurso/",
+   "obs": ""
+  },
+  {
+   "nome": "CIS-AMAVI",
+   "site": "https://cisamavi.sc.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CISCOPAR",
+   "site": "https://portal.ciscopar.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CISLIPA",
+   "site": "https://www.cislipalitoral.com.br/?meio=16770",
+   "obs": ""
+  },
+  {
+   "nome": "CKM Serviços",
+   "site": "http://www.makiyama.com.br/Area_de_Concursos_Processos_Seletivos.html",
+   "obs": ""
+  },
+  {
+   "nome": "CL Consultoria e Projetos",
+   "site": "https://clconsultoriaeprojetos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CMM - Concursos e Seletivos",
+   "site": "https://portal.cmmconcursos.com.br/edital/index/andamento",
+   "obs": ""
+  },
+  {
+   "nome": "Colégio Pedro II",
+   "site": "https://dhui.cp2.g12.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COMAGSUL - PE",
+   "site": "https://comagsul.pe.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COMPERVE - UFRN",
+   "site": "https://www.comperve.ufrn.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COMVEST - UNICAMP",
+   "site": "https://www.comvest.unicamp.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COMVEST UFAM",
+   "site": "https://compec.ufam.edu.br/",
+   "obs": "(atual COMPEC da UFAM)"
+  },
+  {
+   "nome": "CONCEPÇÃO",
+   "site": "https://www.concepcaoconsultoria.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Concursos-MS",
+   "site": "https://www2.concursos.ms.gov.br/?location=editais",
+   "obs": ""
+  },
+  {
+   "nome": "CONED",
+   "site": "http://www.coned.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "CONSCAM",
+   "site": "https://www.conscamweb.com.br/home.do",
+   "obs": ""
+  },
+  {
+   "nome": "CONSEP",
+   "site": "https://www.consep-pi.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CONSESP",
+   "site": "https://www.consesp.com.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "CONSULPAM",
+   "site": "https://consulpam.com.br/index.php?menu=concursos",
+   "obs": ""
+  },
+  {
+   "nome": "CONSULPLAN",
+   "site": "https://www.consulplan.net/",
+   "obs": ""
+  },
+  {
+   "nome": "CONTEMAX",
+   "site": "https://www.contemaxconsultoria.com.br/site/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Coperve - FURG",
+   "site": "https://progep.furg.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COPERVE - UFSC",
+   "site": "https://coperve.ufsc.br/outros-concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "COPESE - UFJF",
+   "site": "https://www2.ufjf.br/copese/",
+   "obs": ""
+  },
+  {
+   "nome": "COPESE - UFPI",
+   "site": "https://copese.ufpi.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "COPESE - UFT",
+   "site": "https://www.uft.edu.br/copese/",
+   "obs": ""
+  },
+  {
+   "nome": "COPEVE - UFMG",
+   "site": "https://site.copeve.ufmg.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "COPEVE-UFAL",
+   "site": "https://copeve.ufal.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "COPEVE-UFMS",
+   "site": "https://insc.copeve.ufms.br/front/",
+   "obs": ""
+  },
+  {
+   "nome": "COPS-UEL",
+   "site": "https://www.cops.uel.br",
+   "obs": ""
+  },
+  {
+   "nome": "COSEAC",
+   "site": "https://portal.coseac.uff.br/concursos-externos/",
+   "obs": ""
+  },
+  {
+   "nome": "COTEC",
+   "site": "https://cotec.fadenor.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "COVEST-COPSET",
+   "site": "https://www.covest.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CPCON",
+   "site": "https://cpcon.uepb.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Creative Group",
+   "site": "https://creativegroup.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Crescer Concursos",
+   "site": "https://www.crescerconcursos.com.br/concursos/inscricoes-abertas",
+   "obs": ""
+  },
+  {
+   "nome": "CRF-TO",
+   "site": "https://crfto.org.br/concurso-publico/",
+   "obs": ""
+  },
+  {
+   "nome": "CRO - SC",
+   "site": "https://www.crosc.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "CSC Consultoria",
+   "site": "https://www.cscconsultoria.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "DAE de Bauru - SP",
+   "site": "https://www.daebauru.sp.gov.br/empresa.php?item=CO3",
+   "obs": ""
+  },
+  {
+   "nome": "DECORP",
+   "site": "https://portal.decorp.selecao.site/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Dédalus Concursos",
+   "site": "https://dedalusconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "DEPSEC",
+   "site": "https://depsec.unifap.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Diretoria de Ensino da Região de Jaboticabal - SP",
+   "site": "https://www.educacao.sp.gov.br/urejaboticabal",
+   "obs": ""
+  },
+  {
+   "nome": "Diretoria de Ensino de Andradina - SP",
+   "site": "https://www.educacao.sp.gov.br/ureandradina",
+   "obs": ""
+  },
+  {
+   "nome": "DIRPS",
+   "site": "https://www.portalselecao.ufu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "DMAES de Ponte Nova - MG",
+   "site": "https://www.dmaespontenova.mg.gov.br/processos-seletivos/tipo/concurso-publico/1",
+   "obs": ""
+  },
+  {
+   "nome": "DPE-PE",
+   "site": "https://www.defensoria.pe.def.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "DPE-RJ",
+   "site": "https://defensoria.rj.def.br/Institucional/Estagio_Concurso_Publico",
+   "obs": ""
+  },
+  {
+   "nome": "ECONRIO",
+   "site": "https://econrio.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "EDUCA",
+   "site": "https://educapb.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Educax Educacional",
+   "site": "https://www.educaxconcursos.com.br/?text=",
+   "obs": ""
+  },
+  {
+   "nome": "EJEF",
+   "site": "https://ejef.tjmg.jus.br/",
+   "obs": ""
+  },
+  {
+   "nome": "EJUD-PI",
+   "site": "https://www.tjpi.jus.br/portaltjpi/ejud/",
+   "obs": ""
+  },
+  {
+   "nome": "EPCAR",
+   "site": "https://www2.fab.mil.br/epcar/",
+   "obs": ""
+  },
+  {
+   "nome": "EPL Concursos",
+   "site": "https://www.eplconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "ESDN",
+   "site": "https://portal.selecao.esdnonline.com/edital/index/abertos",
+   "obs": ""
+  },
+  {
+   "nome": "ESMARN",
+   "site": "https://licitario.com.br/contratos/c/41007949000109-2-000050-2026",
+   "obs": ""
+  },
+  {
+   "nome": "ESP - CE",
+   "site": "https://www.ce.gov.br/esp/selecoes-esp-ce/",
+   "obs": ""
+  },
+  {
+   "nome": "ESP-CE",
+   "site": "https://www.ce.gov.br/esp/selecoes-esp-ce/",
+   "obs": ""
+  },
+  {
+   "nome": "ESPM",
+   "site": "https://www.espm.br/cursos-de-graduacao/processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "Estágios CIN",
+   "site": "https://www.estagioscin.org.br/processos_seletivos.php",
+   "obs": ""
+  },
+  {
+   "nome": "Ethos Concursos",
+   "site": "https://www.ethosconcursos.com.br/concursos/status/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "EVO Concursos",
+   "site": "https://evoconcursos.com.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "EXATUS",
+   "site": "https://www.exatuspr.com.br/novo/",
+   "obs": ""
+  },
+  {
+   "nome": "EXATUS-PR",
+   "site": "https://www.exatuspr.com.br/novo/",
+   "obs": ""
+  },
+  {
+   "nome": "Exército",
+   "site": "https://www.eb.mil.br/junte-se-a-nos",
+   "obs": ""
+  },
+  {
+   "nome": "FAC-FEA",
+   "site": "https://feata.edu.br/processo-seletivo/",
+   "obs": ""
+  },
+  {
+   "nome": "FACET Concursos",
+   "site": "https://facetconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FACTO",
+   "site": "https://facto.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FADCT",
+   "site": "https://fadct.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FADE - UFPE",
+   "site": "https://fade.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FADENOR",
+   "site": "https://fadenor.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FADESP",
+   "site": "http://concursos.fadesp.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FADURPE",
+   "site": "https://fadurpe.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FAE",
+   "site": "https://fae.edu/",
+   "obs": ""
+  },
+  {
+   "nome": "FAFIPA",
+   "site": "https://www.fundacaofafipa.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FAMA",
+   "site": "https://famaconsultoria.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "FAMA - PR",
+   "site": "https://famapr.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FAPEC - AL",
+   "site": "https://portal.fapec.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "FAPERP",
+   "site": "https://portalfaperp.com.br/site/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FAPESE",
+   "site": "https://www.fapese.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FAPEU",
+   "site": "https://fapeu.org.br/selecoespublicas",
+   "obs": ""
+  },
+  {
+   "nome": "FAPTO",
+   "site": "https://fapto.org.br/site/pagina/view?url=concursos",
+   "obs": ""
+  },
+  {
+   "nome": "FASTEF",
+   "site": "https://fastef.ufc.br/selecoes-publicas/",
+   "obs": ""
+  },
+  {
+   "nome": "FAT",
+   "site": "https://fundacaofat.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FAU",
+   "site": "https://www.concursosfau.com.br/novo/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "FAUEL",
+   "site": "https://fauel.org.br/processoseletivo.php",
+   "obs": ""
+  },
+  {
+   "nome": "FAURGS",
+   "site": "https://www.faurgs.com.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FCC",
+   "site": "https://www.concursosfcc.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FCM",
+   "site": "https://fundacaocefetminas.org.br/concursos-e-processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "FCPC",
+   "site": "https://centraldeconcursos.fcpc.ufc.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FDC",
+   "site": "https://www.domcintra.org.br/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "FEAS de Curitiba - PR",
+   "site": "https://feas.curitiba.pr.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FEC",
+   "site": "https://somosfec.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FEMA",
+   "site": "https://www.fema.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FEMPERJ",
+   "site": "https://femperj.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Fênix",
+   "site": "https://portal.fenix.selecao.site/edital/index/andamento",
+   "obs": ""
+  },
+  {
+   "nome": "Fênix Concursos",
+   "site": "https://fenixconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FEPESE",
+   "site": "https://fepese.org.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FGR",
+   "site": "https://fgr.org.br/novo05/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FGV",
+   "site": "https://conhecimento.fgv.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "FIOCRUZ",
+   "site": "https://concurso2023.fiotec.fiocruz.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FLEM Concursos",
+   "site": "https://flemconcursos.org.br/home.php?pagina=principal",
+   "obs": ""
+  },
+  {
+   "nome": "FLUXO CONSULTORIA",
+   "site": "https://fluxoconsultoria.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FMP Concursos",
+   "site": "https://concursosfmp.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FRONTE",
+   "site": "https://portal.fronteprojetos.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "FSA",
+   "site": "https://www.fsa.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FSPSS",
+   "site": "https://www.fspss.org.br/publicacoes_categorias/concurso-publico",
+   "obs": ""
+  },
+  {
+   "nome": "FUCAP",
+   "site": "https://fucapconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FucapSul",
+   "site": "https://institutofucap.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUJB",
+   "site": "https://portal.fujb.ufrj.br/Login.aspx?ReturnUrl=%2F",
+   "obs": ""
+  },
+  {
+   "nome": "FUMARC",
+   "site": "https://www.fumarc.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNATEC",
+   "site": "https://www.funatec.org.br/concursos/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "FUNCAMP",
+   "site": "https://www.funcamp.unicamp.br/portal",
+   "obs": ""
+  },
+  {
+   "nome": "FUNCEPE",
+   "site": "https://funcepe.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNCERN",
+   "site": "https://www.funcern.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação CEFETBAHIA",
+   "site": "https://www.fundacaocefetbahia.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação CETAP",
+   "site": "https://www.fundacaocetap.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação CETREDE",
+   "site": "https://fundacaocetrede.ufc.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação de Apoio à UNESPAR",
+   "site": "https://www.fundacaofafipa.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação Editora Unesp - SP",
+   "site": "https://editoraunesp.com.br/processoseletivo",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação FAPEC",
+   "site": "https://portal.concurso.fundacaofapec.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Fundação La Salle",
+   "site": "https://fundacaolasalle.org.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDAÇÃO SOUSÂNDRADE",
+   "site": "https://fsadu.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDAPE",
+   "site": "https://fundape.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDATEC",
+   "site": "https://www.fundatec.org.br/portal/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDECT",
+   "site": "https://www.fundect.ms.gov.br/informativos/consultas/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDEP (Gestão de Concursos)",
+   "site": "https://concursos.fundep.ufmg.br/site/site/default.aspx",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDEPES",
+   "site": "https://www.fundepes.br/editais/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDESTE",
+   "site": "https://fundeste.org.br/index.php",
+   "obs": ""
+  },
+  {
+   "nome": "FUNDMED - RS",
+   "site": "https://fundmed.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNEC",
+   "site": "https://funec-concursos.contagem.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNECE",
+   "site": "https://www.cev.uece.br/home/home/concursos-servicos/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNJAB-SC",
+   "site": "https://www.funjab.com.br/selecoes-publicas",
+   "obs": ""
+  },
+  {
+   "nome": "FUNRIO",
+   "site": "https://concursos.funrio.org/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNTEF - PR",
+   "site": "https://funtefpr.org.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FUNVAPI",
+   "site": "https://www.funvapi.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FURB",
+   "site": "https://www.furb.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "FURG",
+   "site": "https://progep.furg.br/",
+   "obs": ""
+  },
+  {
+   "nome": "FUVEST",
+   "site": "https://www.fuvest.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Gama Consult",
+   "site": "https://www.gamaconsult.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "GANZAROLI",
+   "site": "https://app.ganzaroliassessoria.com.br/app_concursos_home.aspx",
+   "obs": ""
+  },
+  {
+   "nome": "Gestão Concurso",
+   "site": "https://gestaoeconcurso.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "GROUP Services",
+   "site": "https://groupservicesltda.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Grupo TALENT",
+   "site": "https://talentconcursos.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "GSA CONCURSOS",
+   "site": "http://www.gsaconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "GUALIMP",
+   "site": "https://gualimp.com.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "HC Assessoria",
+   "site": "https://hcassessoria.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "HCFMB - SP",
+   "site": "https://www.hcfmb.sp.gov.br/hcfmb/transparencia/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "HCRP",
+   "site": "https://extranet2.hcrp.usp.br/novorh/ListaConcursos.aspx?s=1&st=0",
+   "obs": ""
+  },
+  {
+   "nome": "IADES",
+   "site": "https://www.iades.com.br/inscricao/?v=andamento",
+   "obs": ""
+  },
+  {
+   "nome": "IADHED",
+   "site": "https://iadhed.org/",
+   "obs": ""
+  },
+  {
+   "nome": "Iamspe - SP",
+   "site": "https://www.iamspe.sp.gov.br/iamspe/faca_parte_do_iamspe/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IAN",
+   "site": "https://portal.ian.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "IASP",
+   "site": "https://www.institutoiasp.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IASPE",
+   "site": "https://portal.institutoiaspe.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IBADE",
+   "site": "https://ww2.ibade.org.br/Home/Concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IBAM",
+   "site": "https://www.ibamsp-concursos.org.br",
+   "obs": ""
+  },
+  {
+   "nome": "IBC",
+   "site": "https://ibconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IBEC",
+   "site": "https://concursos.ibecconquista.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IBEPP",
+   "site": "https://portal.institutoibepp.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Ibest",
+   "site": "https://institutoibest.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "IBFC",
+   "site": "https://concursos.ibfc.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IBGP",
+   "site": "https://ibgpconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IBPTEC",
+   "site": "https://www.ibptec.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "ICAP",
+   "site": "https://www.icap-to.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "ICECE",
+   "site": "https://selecao.icece.org.br/site",
+   "obs": ""
+  },
+  {
+   "nome": "IDCAP",
+   "site": "https://www.idcap.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IDECAN",
+   "site": "https://idecan.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IDEP Brasil",
+   "site": "https://idep-brasil.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IDESG",
+   "site": "https://idesg.org.br/processos-de-selecao/",
+   "obs": ""
+  },
+  {
+   "nome": "IDHTEC",
+   "site": "http://www.idhtec.org.br",
+   "obs": ""
+  },
+  {
+   "nome": "IDIB",
+   "site": "https://idib.org.br/category/concursos/inscricoes-abertas/",
+   "obs": ""
+  },
+  {
+   "nome": "IERR",
+   "site": "https://portal.ierr.edu.br/transparencia/editais/",
+   "obs": ""
+  },
+  {
+   "nome": "IESES",
+   "site": "https://ieses.org/projetos",
+   "obs": ""
+  },
+  {
+   "nome": "IF Baiano",
+   "site": "https://ifbaiano.edu.br/portal/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "IF Sertão - PE",
+   "site": "https://ifsertaope.edu.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "IF Sudeste - MG",
+   "site": "https://www.ifsudestemg.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF SUL - MG",
+   "site": "https://portal.ifsuldeminas.edu.br/index.php/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "IF Sul Rio-Grandense",
+   "site": "http://concursos.ifsul.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-BA",
+   "site": "https://portal.ifba.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-CE",
+   "site": "https://portal.ifce.edu.br/processos-seletivos/buscar/?tipo=8",
+   "obs": ""
+  },
+  {
+   "nome": "IF-ES",
+   "site": "https://www.ifes.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-GO",
+   "site": "https://www.ifg.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-MA",
+   "site": "https://portal.ifma.edu.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-MG",
+   "site": "https://portal.concursos.ifmg.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-MS",
+   "site": "https://selecao.ifms.edu.br/perfil/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "IF-MT",
+   "site": "https://seletivo.ifmt.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-PA",
+   "site": "https://www.ifpa.edu.br/concurso-e-processo-seletivo",
+   "obs": ""
+  },
+  {
+   "nome": "IF-PB",
+   "site": "https://www.ifpb.edu.br/concursopublico",
+   "obs": ""
+  },
+  {
+   "nome": "IF-PE",
+   "site": "https://portal.ifpe.edu.br/acesso-a-informacao/servidores/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-PI",
+   "site": "https://www.ifpi.edu.br/processos-seletivos/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-PR",
+   "site": "https://ifpr.edu.br/acesso-a-informacao/servidores/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-RJ",
+   "site": "https://www.ifrj.edu.br/trabalhe-ifrj",
+   "obs": ""
+  },
+  {
+   "nome": "IF-RN",
+   "site": "https://portal.ifrn.edu.br/processos-seletivos/buscar/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-RR",
+   "site": "https://sgc.ifrr.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-RS",
+   "site": "https://ifrs.edu.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "IF-SC",
+   "site": "https://www.ifsc.edu.br/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-SE",
+   "site": "https://www.ifs.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-SP",
+   "site": "https://www.ifsp.edu.br/trabalhe-conosco/90-processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "IF-TO",
+   "site": "https://www.ifto.edu.br/editais/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "IFB",
+   "site": "https://www.ifb.edu.br/certames",
+   "obs": ""
+  },
+  {
+   "nome": "IFC",
+   "site": "https://concursos.ifc.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IFMG",
+   "site": "https://portal.concursos.ifmg.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IGDRH",
+   "site": "https://www.igdrh.org.br",
+   "obs": ""
+  },
+  {
+   "nome": "IGECAP",
+   "site": "https://igecap.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IGECS",
+   "site": "https://www.igecs.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IGEDUC",
+   "site": "https://www.igeduc.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IMA",
+   "site": "https://imamconcursos.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IMAGINE",
+   "site": "https://imagine.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IMAM",
+   "site": "https://www.imam.org.br/sitenoticia/processo_seletivo.aspx",
+   "obs": ""
+  },
+  {
+   "nome": "IMPARH",
+   "site": "https://concursos.fortaleza.ce.gov.br/selecoes/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "INAZ do Pará",
+   "site": "https://paconcursos.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "INBRAEDEM",
+   "site": "https://www.inbraedem.org/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "INBRASP",
+   "site": "https://www.inbrasp.org/index.php?menu=concursos",
+   "obs": ""
+  },
+  {
+   "nome": "INCP",
+   "site": "https://concursos.incpconcursos.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INDEPAC",
+   "site": "https://indepac.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "INEP",
+   "site": "https://www.gov.br/inep/pt-br",
+   "obs": ""
+  },
+  {
+   "nome": "INEP BRASIL",
+   "site": "https://inepbrasil.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INETE",
+   "site": "https://inet.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INIDE",
+   "site": "https://portal.inide.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Inovaty",
+   "site": "https://www.inovaty.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INQC",
+   "site": "https://www.inqc.org.br/index.php",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Abaré-eté",
+   "site": "https://abareete.proseleta.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Access",
+   "site": "https://access.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Acesso",
+   "site": "https://www.institutoacesso.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Ágata",
+   "site": "https://institutoagata.com.br/sitenovo/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Águia",
+   "site": "https://portal.institutoaguia.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Ânima Sociesc",
+   "site": "https://sociesc.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INSTITUTO AOCP",
+   "site": "https://www.institutoaocp.org.br/concursos/index.html",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Avalia",
+   "site": "https://www.avalia.org.br/concursos/status/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Avaliar",
+   "site": "https://www.institutoavaliar.org.br",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Avançar",
+   "site": "https://www.institutoavancarpr.org.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Coelho Neto",
+   "site": "https://institutocoelhoneto.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Consulplan",
+   "site": "https://institutoconsulplan.org.br/Concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Darwin",
+   "site": "https://institutodarwin.com/portal/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Exata",
+   "site": "https://portal.selecao.institutoexata.com/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Excelência",
+   "site": "https://institutoexcelenciapr.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Fênix",
+   "site": "https://institutofenix.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Fucap",
+   "site": "https://institutofucap.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto IBDO",
+   "site": "https://www.institutoibdo.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto IBDO Projetos",
+   "site": "https://www.ibdoprojetos.org.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto IBED",
+   "site": "https://inscricao.institutoibed.org/home",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto IDEAP",
+   "site": "https://novo.institutoideap.com.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Indec",
+   "site": "https://www.institutoindec.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto JK",
+   "site": "https://institutojkma.org/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Legalle",
+   "site": "https://portal.institutolegalle.org.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Legatus",
+   "site": "https://www.legatus.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INSTITUTO MAIS",
+   "site": "https://www.institutomais.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INSTITUTO OMNI",
+   "site": "https://www.omniinstituto.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Palavras",
+   "site": "https://institutopalavras.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Primeira Opção",
+   "site": "https://portal.concursos.institutoprimeiraopcao.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "INSTITUTO PRÓ-MUNICÍPIO",
+   "site": "https://promunicipio.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Referência",
+   "site": "https://ireferencia.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Seleção",
+   "site": "https://institutoselecao.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Select",
+   "site": "https://institutoselect.org/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Seletiva",
+   "site": "https://institutoseletiva.com.br/#concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto SEPROD",
+   "site": "https://www.seprod.com.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Tupy",
+   "site": "https://portal.institutotupy.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto UniFil",
+   "site": "https://main.institutounifil.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Instituto Unique",
+   "site": "https://www.institutounique.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "INTEC",
+   "site": "https://www.concursosintec.org.br/concurso-publico/",
+   "obs": ""
+  },
+  {
+   "nome": "INTEGRI",
+   "site": "https://www.integribrasil.com.br/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "Intelectus",
+   "site": "https://www.intelectus-ap.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IOBV",
+   "site": "https://iobv.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "IPEFAE",
+   "site": "https://www.ipefae.org.br/Admin/Concurso",
+   "obs": ""
+  },
+  {
+   "nome": "ISBA",
+   "site": "https://isba.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "ISET",
+   "site": "https://iset.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "Itame",
+   "site": "https://itame.com.br/concursos?sit=inscricoes",
+   "obs": ""
+  },
+  {
+   "nome": "IV - UFG",
+   "site": "https://institutoverbena.ufg.br/",
+   "obs": ""
+  },
+  {
+   "nome": "JCM CONCURSOS",
+   "site": "http://www.jcmconcursos.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "JLZ",
+   "site": "https://jlz.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Jota Consultoria",
+   "site": "https://concursosjota.com.br/category/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "JPAD",
+   "site": "https://portal.jpad.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "JVL Concursos",
+   "site": "https://jvlconcursos.com.br/concursos/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "KLC",
+   "site": "https://www.klcconcursos.com.br/?pag=con",
+   "obs": ""
+  },
+  {
+   "nome": "LEGALLE Concursos",
+   "site": "https://portal.editais.legalleconcursos.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Makiyama",
+   "site": "http://www.makiyama.com.br/Area_de_Concursos_Processos_Seletivos.html",
+   "obs": ""
+  },
+  {
+   "nome": "MARANATHA Assessoria",
+   "site": "https://www.maranathaassessoria.com.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Marinha",
+   "site": "https://concursos.marinha.mil.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Master Consultoria",
+   "site": "https://master-al.com.br/category/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Máxima",
+   "site": "https://portal.mbgestaopublica.com.br/edital",
+   "obs": ""
+  },
+  {
+   "nome": "Método Soluções Educacionais",
+   "site": "https://www.metodoesolucoes.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "MetroCapital Soluções",
+   "site": "https://www.metrocapital.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "METRÓPOLE",
+   "site": "https://concursos.metropolesolucoes.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "MGA",
+   "site": "https://mgaconcursospublicos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "MGS",
+   "site": "https://www.mgs.srv.br/processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "MPDFT",
+   "site": "https://www.mpdft.mp.br/portal/index.php/concursos-menu",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-BA",
+   "site": "https://www.mpba.mp.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-GO",
+   "site": "https://www.mpgo.mp.br/coliseu/concursos/novos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-MA",
+   "site": "https://www.mpma.mp.br/concursos-mpma/",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-MG",
+   "site": "https://www.mpmg.mp.br/portal/menu/servicos/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-MS",
+   "site": "https://www.mpms.mp.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-MT",
+   "site": "https://transparencia.mpmt.mp.br/gestao-pessoas/concursos-selecoes",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-PB",
+   "site": "https://www.mppb.mp.br/index.php/pt/transparencia/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-PR",
+   "site": "https://mppr.mp.br/Pagina/Concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-RJ",
+   "site": "https://www.mprj.mp.br/transparencia/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-RS",
+   "site": "https://www.mprs.mp.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-SC",
+   "site": "https://www.mpsc.mp.br/concurso-servidor",
+   "obs": ""
+  },
+  {
+   "nome": "MPE-SP",
+   "site": "https://www.mpsp.mp.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPF",
+   "site": "https://www.mpf.mp.br/o-mpf/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPM",
+   "site": "https://www.mpm.mp.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "MPT",
+   "site": "https://www.mpu.mp.br/concursos/concurso-publico-de-procuradores",
+   "obs": ""
+  },
+  {
+   "nome": "MS Consultoria",
+   "site": "https://concursos.msconc.com.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "MSConcursos",
+   "site": "https://msconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "NC-UFPR",
+   "site": "https://servicos.nc.ufpr.br/PortalNC/Home",
+   "obs": ""
+  },
+  {
+   "nome": "NCE-UFRJ",
+   "site": "https://portal.nce.ufrj.br/index.php",
+   "obs": ""
+  },
+  {
+   "nome": "NEMESIS",
+   "site": "https://www.nemesisconsult.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Nosso Rumo",
+   "site": "https://nossorumo.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "NTCS",
+   "site": "https://portal.ntcs.selecao.site/",
+   "obs": ""
+  },
+  {
+   "nome": "NUCEPE",
+   "site": "https://uespi.br/nucepe/",
+   "obs": ""
+  },
+  {
+   "nome": "OBJETIVA",
+   "site": "https://www.objetivas.com.br/home",
+   "obs": ""
+  },
+  {
+   "nome": "OM CONSULTORIA",
+   "site": "https://www.omconcursos.com.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "OMINI",
+   "site": "https://omniconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "OMNI",
+   "site": "https://www.omniconcursospublicos.com.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "Organização Paulista em Gestão Pública",
+   "site": "https://concurso.organizacaopaulista.com.br/conteudo/12/",
+   "obs": ""
+  },
+  {
+   "nome": "PaqTcPB",
+   "site": "https://www.paqtc.org.br/portal/public/",
+   "obs": ""
+  },
+  {
+   "nome": "PC-MG",
+   "site": "https://www.policiacivil.mg.gov.br/pagina/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "PC-RJ",
+   "site": "https://www.policiacivil.rj.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PC-RS",
+   "site": "https://www.pc.rs.gov.br/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "PC-SP",
+   "site": "https://www.policiacivil.sp.gov.br/portal/faces/pages_home/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-GO",
+   "site": "https://goias.gov.br/procuradoria/concursos-e-selecoes/",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-MS",
+   "site": "https://www.pge.ms.gov.br/informativo/concursos-publicos-e-processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-PA",
+   "site": "https://www.pge.pa.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-RJ",
+   "site": "https://www.pgeconcursos.rj.gov.br/Inicial.asp",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-RN",
+   "site": "http://www.pge.rn.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PGE-RO",
+   "site": "https://pge.ro.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PGM-NI",
+   "site": "https://novaiguacu.rj.gov.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "PGM-RJ",
+   "site": "https://procuradoria.prefeitura.rio/concursos-e-estagios/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "PGR",
+   "site": "https://www.mpf.mp.br/o-mpf/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "PGT",
+   "site": "https://www.mpu.mp.br/concursos/concurso-publico-de-procuradores",
+   "obs": ""
+  },
+  {
+   "nome": "Planejar Consultoria",
+   "site": "https://www.planejarconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Planexcon",
+   "site": "https://concursos.planexcon.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PM-MG",
+   "site": "https://www.sistemas2pm.mg.gov.br/inscricao/inscricao.asp",
+   "obs": ""
+  },
+  {
+   "nome": "PM-MT",
+   "site": "https://www.pm.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "POLICON",
+   "site": "https://concurso.policontecnologia.com.br/#concursos",
+   "obs": ""
+  },
+  {
+   "nome": "PR-4 UFRJ",
+   "site": "https://concursos.pr4.ufrj.br/index.php/inicio",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Agrolândia - SC",
+   "site": "https://agrolandia.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Alfenas - MG",
+   "site": "https://www.alfenas.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Altamira do Paraná-PR",
+   "site": "https://www.altamiradoparana.pr.gov.br/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Alto Araguaia - MT",
+   "site": "https://altoaraguaia.mt.gov.br/categoria/concursos-e-processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Anagé - BA",
+   "site": "https://anage.ba.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Anchieta - ES",
+   "site": "https://anchieta-es.portaltp.com.br/consultas/documentos.aspx?id=1390",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Arapiraca - AL",
+   "site": "https://web.arapiraca.al.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Arenápolis - MT",
+   "site": "https://www.arenapolis.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Aurora - CE",
+   "site": "https://www.aurora.ce.gov.br/processoseletivo.php?tipo=24&cat=&Desc=",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Balneário Barra do Sul - SC",
+   "site": "https://balneariobarradosul.atende.net/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Balneário Camboriú - SC",
+   "site": "https://antigo.bc.sc.gov.br/conteudo.cfm?caminho=concursos-e-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Barão de Antonina - SP",
+   "site": "https://www.baraodeantonina.sp.gov.br/portal/editais/3/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Barbacena - MG",
+   "site": "https://www1.barbacena.mg.gov.br/portal/paginas-dinamicas-categoria/9/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Barra do Bugres - MT",
+   "site": "https://barradobugres.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Barra Longa - MG",
+   "site": "https://www.barralonga.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bauru - SP",
+   "site": "https://www2.bauru.sp.gov.br/administracao/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Belmonte - SC",
+   "site": "https://belmonte.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bertioga - SP",
+   "site": "https://www.bertioga.sp.gov.br/cidadao/concurso-publico",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Betim - MG",
+   "site": "https://www.betim.mg.gov.br/portal/secretarias-paginas/176/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Biguaçu - SC",
+   "site": "https://www.bigua.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bom Despacho - MG",
+   "site": "https://bomdespacho.atende.net/transparencia/item/editais-de-concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bom Retiro - SC",
+   "site": "https://bomretiro.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bombinhas - SC",
+   "site": "https://bombinhas.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Bozano - RS",
+   "site": "https://www.bozano.rs.gov.br/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Caçapava - SP",
+   "site": "https://cacapava.sp.gov.br/publicacoes/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Cacimbinhas - AL",
+   "site": "https://transparencia.cacimbinhas.al.gov.br/recursos-humanos/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Cajati - SP",
+   "site": "https://www.cajati.sp.gov.br/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Campina Grande do Sul - PR",
+   "site": "https://campinagrandedosul.pr.gov.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Campinápolis - MT",
+   "site": "https://www.campinapolis.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Campinas - SP",
+   "site": "https://www.campinas.sp.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Cândido de Abreu - PR",
+   "site": "https://www.ingadigital.com.br/transparencia/?id_cliente=1093&sessao=b054603368csb0",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Cândido Godói - RS",
+   "site": "https://candidogodoi.rs.gov.br/site/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Canelinha - SC",
+   "site": "https://canelinha.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Catas Altas - MG",
+   "site": "https://www.catasaltas.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Caxambu do Sul - SC",
+   "site": "https://caxambudosul.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Chopinzinho - PR",
+   "site": "https://www.chopinzinho.pr.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Clevelândia - PR",
+   "site": "https://clevelandia.pr.gov.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Contagem - MG",
+   "site": "https://portal.contagem.mg.gov.br/portal/editais/3",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Coqueiral - MG",
+   "site": "https://www.coqueiral.mg.gov.br/portal/editais/3",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Coração de Jesus - MG",
+   "site": "https://coracaodejesus.mg.gov.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Curiúva - PR",
+   "site": "http://www.ingadigital.com.br/transparencia/index.php?id_cliente=11992&sessao=1053fe81eacs10",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Florianópolis - SC",
+   "site": "https://www.pmf.sc.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Fortaleza - CE",
+   "site": "https://concursos.fortaleza.ce.gov.br/selecoes/em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Garuva- SC",
+   "site": "https://www.garuva.sc.gov.br/cidadao/pagina/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Gaspar - SC",
+   "site": "https://www.gaspar.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Guaramirim - SC",
+   "site": "https://guaramirim.atende.net/cidadao/pagina/processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Iguatu - CE",
+   "site": "https://www.iguatu.ce.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Imperatriz - MA",
+   "site": "https://transparencia.imperatriz.ma.gov.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Indaial - SC",
+   "site": "https://indaial.atende.net/subportal/concursos-processos-seletivos-e-chamadas-publicas",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Inimutaba - MG",
+   "site": "https://inimutaba.mg.gov.br/category/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Ipira - SC",
+   "site": "https://ipira.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Ipumirim - SC",
+   "site": "https://ipumirim.sc.gov.br/concurso/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Itambaracá - PR",
+   "site": "https://itambaraca.pr.gov.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Itapevi - SP",
+   "site": "https://itapevi.sp.gov.br/concursos-e-selecoes/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Itapoá - SC",
+   "site": "https://itapoa.atende.net/cidadao/pagina/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de João Monlevade - MG",
+   "site": "https://www.pmjm.mg.gov.br/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Londrina - PR",
+   "site": "https://portal.londrina.pr.gov.br/concurso-governo",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Lontras - SC",
+   "site": "https://lontras.atende.net/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Major Vieira - SC",
+   "site": "https://majorvieira.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Mondaí - SC",
+   "site": "https://mondai.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Monte Belo - MG",
+   "site": "https://www.montebelo.mg.gov.br/portal/editais/3",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Motuca - SP",
+   "site": "https://www.motuca.sp.gov.br/concursos.php",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Nova Tebas - PR",
+   "site": "https://www.ingadigital.com.br/transparencia/index.php?id_cliente=51&sessao=f60fe991a0csf6",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Orleans - SC",
+   "site": "https://pmo.sc.gov.br/category/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Palhoça - SC",
+   "site": "https://palhoca.atende.net/#!/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Paracatu - MG",
+   "site": "https://www.paracatu.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Pejuçara - RS",
+   "site": "https://www.pejucara.rs.gov.br/concurso/categoria/24/processo-seletivo/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Pescaria Brava - SC",
+   "site": "https://pescariabrava.sc.gov.br/pagina-43182/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Picos - PI",
+   "site": "https://www2.picos.pi.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Piraí do Sul - PR",
+   "site": "https://piraidosul.pr.gov.br/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Porto Alegre - RS",
+   "site": "https://www.portoalegre.rs.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Primavera do Leste - MT",
+   "site": "https://seletivo.primaveradoleste.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Realeza - PR",
+   "site": "https://www.realeza.pr.gov.br/concursos/vigentes",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Rio Negro - PR",
+   "site": "https://rionegro.pr.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Rondonópolis - MT",
+   "site": "https://www.rondonopolis.mt.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Salgadinho - PE",
+   "site": "https://www.transparenciapm.salgadinho.pe.gov.br/concursos.php",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Santa Bárbara - MG",
+   "site": "https://www.santabarbara.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Santana do Deserto - MG",
+   "site": "https://santanadodeserto.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Santo Antônio do Monte - MG",
+   "site": "https://www.samonte.mg.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de São João Batista - SC",
+   "site": "https://sjbatista.sc.gov.br/concursos-e-processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de São Luiz do Paraitinga - SP",
+   "site": "https://saoluizdoparaitinga.sp.gov.br/publicacoes/concursos-e-processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de São Miguel do Oeste - SC",
+   "site": "https://www.saomiguel.sc.gov.br/concursos-processos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de São Roque do Canaã - ES",
+   "site": "https://www.saoroquedocanaa.es.gov.br/selecao",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Schroeder - SC",
+   "site": "https://schroeder.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Seara - SC",
+   "site": "https://seara.atende.net/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Sobral - CE",
+   "site": "https://www.sobral.ce.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Terra Boa - PR",
+   "site": "https://terraboa.pr.gov.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Terra de Areia - RS",
+   "site": "https://terradeareia.rs.gov.br/concurso/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Tijucas - SC",
+   "site": "https://www.tijucas.sc.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Toledo - PR",
+   "site": "https://www.toledo.pr.gov.br/municipio/concursos_e_admissao",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Treviso - SC",
+   "site": "https://nfse-treviso.atende.net/cidadao/pagina/editais",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Trombudo Central - SC",
+   "site": "https://www.trombudocentral.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Vargem Grande Paulista - SP",
+   "site": "https://www.vargemgrandepaulista.sp.gov.br/pagina/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Vinhedo - SP",
+   "site": "https://www.vinhedo.sp.gov.br/portal/editais/3",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Vitor Meireles - SC",
+   "site": "https://vitormeireles.sc.gov.br/category/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Vitorino - PR",
+   "site": "https://vitorino.pr.gov.br/concursos-e-pss/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura de Xanxerê - SC",
+   "site": "https://xanxere.sc.gov.br/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "Prefeitura do Rio de Janeiro - RJ",
+   "site": "https://concurso.prefeitura.rio/",
+   "obs": ""
+  },
+  {
+   "nome": "PROAM",
+   "site": "http://www.proamac.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PROFNIT",
+   "site": "https://profnit.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PROGEP",
+   "site": "https://progep.furg.br/",
+   "obs": ""
+  },
+  {
+   "nome": "PROGEPE",
+   "site": "https://progepe.ufpr.br/concursos/?status=inscricoes-abertas",
+   "obs": ""
+  },
+  {
+   "nome": "PROGESP - UFRR",
+   "site": "https://editais.ufrr.br/progesp",
+   "obs": ""
+  },
+  {
+   "nome": "PROGRAD-UFU",
+   "site": "https://www.prograd.ufu.br/area/processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "PROMUN",
+   "site": "https://promunconcursos.com.br/candidato/auth",
+   "obs": ""
+  },
+  {
+   "nome": "PS Concursos",
+   "site": "https://portal.psconcursos.selecao.site/edital",
+   "obs": ""
+  },
+  {
+   "nome": "PUBLICONSULT",
+   "site": "https://www.publiconsult.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "PUC-PR",
+   "site": "https://portal.processoseletivo.pucpr.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Quadrix",
+   "site": "https://quadrix.org.br/",
+   "obs": ""
+  },
+  {
+   "nome": "RBO",
+   "site": "https://www.rboconcursos.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Rede Sarah",
+   "site": "https://www2.sarah.br/ProcessoSeletivo/Selecao?nl=1",
+   "obs": ""
+  },
+  {
+   "nome": "RH MAIS",
+   "site": "https://rhmais.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "RHS Consult",
+   "site": "https://rhsconsult.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "SC TREINAMENTOS",
+   "site": "https://portal.sctreinamentos.selecao.site/edital",
+   "obs": ""
+  },
+  {
+   "nome": "SEAD-GO",
+   "site": "https://goias.gov.br/administracao/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "SEAP",
+   "site": "https://www.seapconcursos.com.br/v2/site/?p=concursos&tipoconcurso=1",
+   "obs": ""
+  },
+  {
+   "nome": "SECPLAN",
+   "site": "https://concursos.secplan.org.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "SEDUC - CE",
+   "site": "https://www.ce.gov.br/seduc/concursos-selecoes/",
+   "obs": ""
+  },
+  {
+   "nome": "SEDUC - PI",
+   "site": "https://concursos.seduc.pi.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "SEGPLAN-GO",
+   "site": "https://goias.gov.br/administracao/concursos-publicos/",
+   "obs": "(portal atual da administração estadual)"
+  },
+  {
+   "nome": "SELECON",
+   "site": "https://selecon.org.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "SEMASA Itajaí",
+   "site": "https://www.semasaitajai.com.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "SENAI - PR",
+   "site": "https://sistemafiep.randstad.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "SEPROD",
+   "site": "https://www.seprod.com.br/concursos/?utm_refererencia=em_andamento",
+   "obs": ""
+  },
+  {
+   "nome": "Serctam",
+   "site": "https://serctam.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "SES - PB",
+   "site": "https://paraiba.pb.gov.br/diretas/saude/editais",
+   "obs": ""
+  },
+  {
+   "nome": "SESAU de Campo Grande - MS",
+   "site": "https://www.campogrande.ms.gov.br/seges/processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "SHDIAS",
+   "site": "https://www.shdias.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "SIGMA ASSESSORIA",
+   "site": "https://sigmaassessoria.com.br/sigma/",
+   "obs": ""
+  },
+  {
+   "nome": "Sigma Consultoria e Pesquisas",
+   "site": "http://www.sigmapesquisas.com.br/concursos.php",
+   "obs": ""
+  },
+  {
+   "nome": "SIGMA RH",
+   "site": "https://web.sigmarh.com.br/home/",
+   "obs": ""
+  },
+  {
+   "nome": "SIPROS",
+   "site": "https://www.sipros.pa.gov.br/",
+   "obs": ""
+  },
+  {
+   "nome": "SPDM",
+   "site": "https://spdm.org.br/trabalhe-conosco/",
+   "obs": ""
+  },
+  {
+   "nome": "SRH",
+   "site": "https://concursos.sgp.uerj.br/",
+   "obs": "(atual SGP da UERJ)"
+  },
+  {
+   "nome": "STATUS",
+   "site": "https://concursos.statusnet.com.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "SUGEP - UFRPE",
+   "site": "https://progepe.ufrpe.br/editais",
+   "obs": ""
+  },
+  {
+   "nome": "SUSTENTE",
+   "site": "https://www.sustente.org.br/site/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "TCE-RS",
+   "site": "https://tcers.tc.br/concursos-e-processos-seletivos-de-estagio/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-AC",
+   "site": "https://www.tjac.jus.br/adm/processos-seletivos/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-AM",
+   "site": "https://www.tjam.jus.br/index.php/concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-AP",
+   "site": "https://www.tjap.jus.br/portal/cidadao-2/cidadao-concursos.html",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-DFT",
+   "site": "https://www.tjdft.jus.br/informacoes/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-ES",
+   "site": "https://www.tjes.jus.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-GO",
+   "site": "https://www.tjgo.jus.br/index.php/informacoes/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-MG",
+   "site": "https://www8.tjmg.jus.br/ConsultaConcursos/faces/pages/inicial.jsp",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-MS",
+   "site": "https://www.tjms.jus.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-MT",
+   "site": "https://www.tjmt.jus.br/paginas/servicos/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-PI",
+   "site": "https://www.tjpi.jus.br/portaltjpi/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-PR",
+   "site": "https://portal.tjpr.jus.br/pesquisa_athos/publico/ajax_concursos.do?actionType=concursosPorTipo&concursos=Concursos+Gerais&idTipos=14&pesquisa=true",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-RO",
+   "site": "https://www.tjro.jus.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-RS",
+   "site": "https://www.tjrs.jus.br/novo/institucional/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "TJ-SC",
+   "site": "https://www.tjsc.jus.br/web/concursos/inicio",
+   "obs": ""
+  },
+  {
+   "nome": "TRF - 2ª Região",
+   "site": "https://www.trf2.jus.br/trf2/portal-transparencia/concursos-estagios",
+   "obs": ""
+  },
+  {
+   "nome": "TRF - 3ª REGIÃO",
+   "site": "https://www.trf3.jus.br/concurso-publico",
+   "obs": ""
+  },
+  {
+   "nome": "TRF - 4ª REGIÃO",
+   "site": "https://www.trf4.jus.br/trf4/controlador.php?acao=pagina_visualizar&id_pagina=2424",
+   "obs": ""
+  },
+  {
+   "nome": "TRT - 6R (PE)",
+   "site": "https://www.trt6.jus.br/portal/transparencia/concurso-publico-para-provimento-de-cargos-de-servidores",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 14R",
+   "site": "https://portal.trt14.jus.br/portal/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 15R",
+   "site": "https://www.trt15.jus.br/",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 16R",
+   "site": "https://www.trt16.jus.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 21R (RN)",
+   "site": "https://www.trt21.jus.br/",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 22 PI",
+   "site": "https://www.trt22.jus.br/",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 23R (MT)",
+   "site": "https://portal.trt23.jus.br/portal/",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 24R (MS)",
+   "site": "https://www.trt24.jus.br/web/transparencia/concursos1",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 2R (SP)",
+   "site": "https://ww2.trt2.jus.br/transparencia/pessoas/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 3R",
+   "site": "https://portal.trt3.jus.br/internet/transparencia/pessoal-1/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 4º Região",
+   "site": "https://www.trt4.jus.br/portais/trt4/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "TRT 8R",
+   "site": "https://www.trt8.jus.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UDESC",
+   "site": "https://www.udesc.br/concursospublicos",
+   "obs": ""
+  },
+  {
+   "nome": "UECE-CEV",
+   "site": "https://www.cev.uece.br/home/home/concursos-servicos/",
+   "obs": ""
+  },
+  {
+   "nome": "UEG",
+   "site": "https://www.nucleodeselecao.ueg.br/processos_t.asp?ct=1",
+   "obs": ""
+  },
+  {
+   "nome": "UEM",
+   "site": "https://prh.uem.br/res",
+   "obs": ""
+  },
+  {
+   "nome": "UEPA",
+   "site": "https://concursos.uepa.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UEPB",
+   "site": "https://uepb.edu.br/editais/concurso-para-professor/",
+   "obs": ""
+  },
+  {
+   "nome": "UERJ",
+   "site": "https://www.uerj.br/concursos-e-editais/",
+   "obs": ""
+  },
+  {
+   "nome": "UERR",
+   "site": "https://cpc.uerr.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UESPI",
+   "site": "https://nucepe.uespi.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFABC",
+   "site": "https://sig.ufabc.edu.br/sigrh/public/concursos/lista_concursos.jsf",
+   "obs": ""
+  },
+  {
+   "nome": "UFAC",
+   "site": "https://www.ufac.br/site/academico/editais-e-concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UFAM",
+   "site": "https://compec.ufam.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFBA",
+   "site": "https://concursos.ufba.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFC",
+   "site": "https://progep.ufc.br/concursos-e-processo-seletivo/",
+   "obs": ""
+  },
+  {
+   "nome": "UFCA",
+   "site": "https://www.ufca.edu.br/admissao/concursos-e-selecoes/tecnicos-administrativos/efetivo/",
+   "obs": ""
+  },
+  {
+   "nome": "UFCG",
+   "site": "https://www.ufcg.edu.br/prt_ufcg/concursos/concursos.php",
+   "obs": ""
+  },
+  {
+   "nome": "Ufersa",
+   "site": "https://meritux.ufersa.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFES",
+   "site": "https://progep.ufes.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFF",
+   "site": "https://editais.uff.br/tipo/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "UFGD",
+   "site": "https://www.ufgd.edu.br/coordenadoria/centro-de-selecao/index",
+   "obs": ""
+  },
+  {
+   "nome": "UFLA",
+   "site": "https://prgdp.ufla.br/portal/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UFMA",
+   "site": "https://portais.ufma.br/PortalUfma/paginas/concursos.jsf",
+   "obs": ""
+  },
+  {
+   "nome": "UFMG",
+   "site": "https://concursos.fundep.ufmg.br/site/site/",
+   "obs": ""
+  },
+  {
+   "nome": "UFMT",
+   "site": "https://concursos.ufmt.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFOP",
+   "site": "https://progep.ufop.br/concursos-p%C3%BAblicos",
+   "obs": ""
+  },
+  {
+   "nome": "UFPA",
+   "site": "https://progep.ufpa.br/progep/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UFPB",
+   "site": "https://progep.ufpb.br/progep/contents/menu/Institucional/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "UFPE",
+   "site": "https://www.ufpe.br/progepe/concursos/concursos-em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "UFPel-CES",
+   "site": "https://concursos.ufpel.edu.br/wp/",
+   "obs": ""
+  },
+  {
+   "nome": "UFPR",
+   "site": "https://www.nc.ufpr.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFR",
+   "site": "https://ufr.edu.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "UFRGS",
+   "site": "https://www.ufrgs.br/site/a-ufrgs/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "UFRN-PRH",
+   "site": "https://ufrn.br/institucional/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UFRPE",
+   "site": "https://progepe.ufrpe.br/editais",
+   "obs": ""
+  },
+  {
+   "nome": "UFRR",
+   "site": "https://www.concursos.ufrr.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFRRJ",
+   "site": "https://servicos.ufrrj.br/concursos/index.php",
+   "obs": ""
+  },
+  {
+   "nome": "UFSBA",
+   "site": "https://concursos.ufsb.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFSC",
+   "site": "https://concursos.ufsc.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFSCAR",
+   "site": "https://www.concursos.ufscar.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UFSJ",
+   "site": "https://ufsj.edu.br/concursos.php",
+   "obs": ""
+  },
+  {
+   "nome": "UFSM",
+   "site": "https://www.ufsm.br/trabalhe-na-ufsm/",
+   "obs": ""
+  },
+  {
+   "nome": "UFTM",
+   "site": "https://www.uftm.edu.br/concursos/tecnico-administrativo/concursos-em-andamento",
+   "obs": ""
+  },
+  {
+   "nome": "UFU-MG",
+   "site": "https://ufu.br/concursos-e-processos-seletivos",
+   "obs": ""
+  },
+  {
+   "nome": "UFV",
+   "site": "https://www.ufv.br/concursos-publicos-na-universidade-federal-de-vicosa/",
+   "obs": ""
+  },
+  {
+   "nome": "UNAMA",
+   "site": "https://vest.unama.br/conteudo/editais",
+   "obs": ""
+  },
+  {
+   "nome": "UNEB",
+   "site": "https://editais.uneb.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNEMAT",
+   "site": "https://seletivos.unemat.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Unesc",
+   "site": "https://unesc.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNESP",
+   "site": "https://inscricoes.unesp.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNESPAR",
+   "site": "https://progesp.unespar.edu.br/regulamentos-de-pessoal/pss-concursos-publicos",
+   "obs": ""
+  },
+  {
+   "nome": "Unibave",
+   "site": "https://unibave.selecao.net.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Unicamp",
+   "site": "https://www.dgrh.unicamp.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "UNICENTRO",
+   "site": "https://www2.unicentro.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIDAVI",
+   "site": "https://concursos.unidavi.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFAL-MG",
+   "site": "https://www.unifal-mg.edu.br/dips/concurso-processo-seletivo/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFAP",
+   "site": "https://depsec.unifap.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFASE - RJ",
+   "site": "https://www.unifase-rj.edu.br/",
+   "obs": ""
+  },
+  {
+   "nome": "Unifei",
+   "site": "https://progepe.unifei.edu.br/concursos-e-processos-seletivos/staes/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFESO",
+   "site": "https://www.unifeso.edu.br/r-humanos.php",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFESP",
+   "site": "https://unifesp.br/reitoria/propessoas/91-coordenadorias-menu/vagas-coordenadorias/813-concursos-publicos-e-processos-seletivos-simplificados",
+   "obs": ""
+  },
+  {
+   "nome": "UNIFIMES",
+   "site": "https://unifimes.edu.br/concursos/",
+   "obs": ""
+  },
+  {
+   "nome": "Unilavras",
+   "site": "https://unilavras.edu.br/institucional/editais-regulamentos/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIMONTES",
+   "site": "https://concurso.unimontes.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIOESTE",
+   "site": "https://concursos.unioeste.br/",
+   "obs": ""
+  },
+  {
+   "nome": "UNIRG",
+   "site": "https://www.unirg.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UNIRIO",
+   "site": "https://www.unirio.br/news/ingresso-1/admissao-de-docentes",
+   "obs": ""
+  },
+  {
+   "nome": "UniRV - GO",
+   "site": "https://www.unirv.edu.br/paginas.php?id=285",
+   "obs": ""
+  },
+  {
+   "nome": "UNITINS",
+   "site": "https://unitins.br/Concursos/Publico",
+   "obs": ""
+  },
+  {
+   "nome": "UNIVALI",
+   "site": "https://www.univali.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UNIVASF - CONCURSOS",
+   "site": "http://www.sistemas.univasf.edu.br/concurso",
+   "obs": ""
+  },
+  {
+   "nome": "UNIVIDA",
+   "site": "https://www.institutounivida.org.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UNO Chapecó",
+   "site": "https://www.unochapeco.edu.br/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "Unoesc",
+   "site": "https://www.unoesc.edu.br/sobre-a-unoesc/servicos-para-a-comunidade/concursos-publicos/",
+   "obs": ""
+  },
+  {
+   "nome": "UPA",
+   "site": "https://candidato.selecoesupa.com/",
+   "obs": ""
+  },
+  {
+   "nome": "UPENET/IAUPE",
+   "site": "https://www.upenet.com.br",
+   "obs": ""
+  },
+  {
+   "nome": "UPF",
+   "site": "https://www.upf.br/trabalhe-com-a-upf",
+   "obs": ""
+  },
+  {
+   "nome": "URI - Santo Ângelo",
+   "site": "https://san.uri.br/extensao/index.php/concursos-2/",
+   "obs": ""
+  },
+  {
+   "nome": "USP",
+   "site": "https://uspdigital.usp.br/marteweb/",
+   "obs": ""
+  },
+  {
+   "nome": "UTFPR",
+   "site": "https://www.utfpr.edu.br/editais/concursos",
+   "obs": ""
+  },
+  {
+   "nome": "UVA - CE",
+   "site": "https://concursos.uvanet.br/",
+   "obs": ""
+  },
+  {
+   "nome": "VUNESP",
+   "site": "https://www.vunesp.com.br/",
+   "obs": ""
+  },
+  {
+   "nome": "WE DO Concursos",
+   "site": "https://wedoconcursos.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "WE DO Serviços",
+   "site": "https://wedoservicos.selecao.net.br/index/abertos/",
+   "obs": ""
+  },
+  {
+   "nome": "Wisdom",
+   "site": "https://portal.wisdomcursos.org/edital",
+   "obs": ""
+  },
+  {
+   "nome": "ZAMBINI",
+   "site": "https://www.zambini.org.br/portal/concursos",
+   "obs": ""
+  }
+ ]
+}
